@@ -3,6 +3,33 @@
   const regions = {england: 'England', devon: 'Devon', cornwall: 'Cornwall'};
   const heights = {england: 640, devon: 560, cornwall: 530};
 
+  const marketPhotos = {
+    'Exeter Cathedral Christmas Market': ['exeter-cathedral-christmas-market-2024', '2024', 'JThomas', '7927390'],
+    'Bristol Christmas Market': ['bristol-christmas-market-2025', '2025', 'Gareth James', '8212374'],
+    'Nottingham Christmas Market': ['nottingham-christmas-market-2024', '2024', 'Graham Hogg', '7939938'],
+  };
+
+  function appendMarketPhoto(article, name) {
+    const photo = marketPhotos[name];
+    if (!photo) return;
+    const [file, year, photographer, sourceId] = photo;
+    const figure = element('figure', '', 'market-map-photo');
+    const image = element('img');
+    image.alt = `${name} in ${year}`;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.src = `/assets/images/${file}.webp`;
+    image.addEventListener('error', () => figure.remove(), {once: true});
+    const caption = element('figcaption', `Past event photo · ${year} · `);
+    const credit = element('a', photographer);
+    credit.href = `https://www.geograph.org.uk/photo/${sourceId}`;
+    const licence = element('a', 'CC BY-SA 2.0');
+    licence.href = 'https://creativecommons.org/licenses/by-sa/2.0/';
+    caption.append(credit, ' / ', licence, ' · converted to WebP');
+    figure.append(image, caption);
+    article.append(figure);
+  }
+
   function element(tag, text, className) {
     const node = document.createElement(tag);
     if (text) node.textContent = text;
@@ -78,6 +105,7 @@
         official.href = market.url;
         article.append(element(paper ? 'h4' : 'h5', market.name), element('p', market.date, 'market-map-date'));
         if (market.note) article.append(element('p', market.note));
+        appendMarketPhoto(article, market.name);
         article.append(official);
         info.append(article);
       }
