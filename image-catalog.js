@@ -121,7 +121,19 @@
     imageKind:'location',imageAlt:'Monmouth Beach at low tide, looking towards Golden Cap; location photograph from July 2010',
     imageReference:'Location photograph (2010), not current tide or access conditions. Original JPEG, cropped only by the card layout. Source licence and credit are recorded on the Image credits page.'
   };
+  photos['exeter-cathedral-christmas-market-2024']={
+    image:'assets/images/exeter-cathedral-christmas-market-2024.webp',
+    credit:'JThomas / Geograph',
+    photoSource:'https://www.geograph.org.uk/photo/7927390',
+    photoLicence:'CC BY-SA 2.0',
+    photoLicenceUrl:'https://creativecommons.org/licenses/by-sa/2.0/',
+    imageKind:'location',
+    imageLabel:'Past event photo · 2024',
+    imageAlt:'Stalls at Exeter Cathedral Christmas Market in 2024',
+    imageReference:'Exeter Cathedral Christmas Market on 14 November 2024. Resized and converted to WebP, with cropping in the card layout.'
+  };
   function photoKey(p){
+    if(p.region==='Exeter'&&/^Exeter Cathedral Christmas Market(?: 2026)?$/.test(p.name))return 'exeter-cathedral-christmas-market-2024';
     if(p.name==='Chessed.me (Online Chess)')return 'chess';
     if(p.region==='Exeter'){
       if(p.name==='Trick or Treat Tram – Seaton Tramway')return 'seaton-tramway';
