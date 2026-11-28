@@ -64,18 +64,3 @@
   .market-map-layout{grid-template-columns:minmax(0,1fr)}
   .christmas-market-map .market-map-pin{width:clamp(24px,5.8vw,35px);height:clamp(24px,5.8vw,35px)}
 }
-
-.market-map-photo {
-  margin: .75rem 0;
-}
-.market-map-photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: .375rem;
-}
-.market-map-photo figcaption {
-  margin-top: .35rem;
-  font-size: .8rem;
-}
