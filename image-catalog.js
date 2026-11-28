@@ -132,7 +132,19 @@
     imageAlt:'Stalls at Exeter Cathedral Christmas Market in 2024',
     imageReference:'Exeter Cathedral Christmas Market on 14 November 2024. Resized and converted to WebP, with cropping in the card layout.'
   };
+  photos['big-sheep-father-christmas']={
+    image:'assets/images/big-sheep-father-christmas.webp',
+    credit:'The BIG Sheep',
+    photoSource:'https://thebigsheep.co.uk/father-christmas-experience/',
+    photoLicence:'',
+    photoLicenceUrl:'',
+    imageKind:'location',
+    imageLabel:'Organiser photo',
+    imageAlt:'Father Christmas and two elves at The BIG Sheep',
+    imageReference:'Organiser photograph used to promote the Father Christmas Experience. Capture date unconfirmed. Resized and converted to WebP.'
+  };
   function photoKey(p){
+    if(p.region==='Exeter'&&p.name==='A Magical Christmas Experience 2026 – The Big Sheep')return 'big-sheep-father-christmas';
     if(p.region==='Exeter'&&/^Exeter Cathedral Christmas Market(?: 2026)?$/.test(p.name))return 'exeter-cathedral-christmas-market-2024';
     if(p.name==='Chessed.me (Online Chess)')return 'chess';
     if(p.region==='Exeter'){
