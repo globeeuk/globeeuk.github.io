@@ -143,7 +143,26 @@
     imageAlt:'Father Christmas and two elves at The BIG Sheep',
     imageReference:'Organiser photograph used to promote the Father Christmas Experience. Capture date unconfirmed. Resized and converted to WebP.'
   };
+  const edenFatherChristmasGallery=[
+    ['welcome','Father Christmas and two elves smiling for the camera'],
+    ['elves','Three elves performing on the stage'],
+    ['on-stage','Father Christmas waving beside an elf'],
+    ['workshop','Father Christmas and elves at the Eden Project'],
+  ].map(([key,alt])=>({src:`assets/images/eden-father-christmas-${key}.webp`,alt}));
+  photos['eden-father-christmas']={
+    image:edenFatherChristmasGallery[0].src,
+    gallery:edenFatherChristmasGallery,
+    credit:'Rob Donald / Eden Project',
+    photoSource:'https://www.edenproject.com/whats-on/father-christmas-at-the-eden-project',
+    photoLicence:'',
+    photoLicenceUrl:'',
+    imageKind:'location',
+    imageLabel:'Photo: Rob Donald / Eden Project',
+    imageAlt:edenFatherChristmasGallery[0].alt,
+    imageReference:'Photographs from the organiser’s Father Christmas gallery, including previous seasons. Resized and converted to WebP.'
+  };
   function photoKey(p){
+    if(p.region==='Exeter'&&p.name==='Father Christmas 2026 – Eden Project')return 'eden-father-christmas';
     if(p.region==='Exeter'&&p.name==='A Magical Christmas Experience 2026 – The Big Sheep')return 'big-sheep-father-christmas';
     if(p.region==='Exeter'&&/^Exeter Cathedral Christmas Market(?: 2026)?$/.test(p.name))return 'exeter-cathedral-christmas-market-2024';
     if(p.name==='Chessed.me (Online Chess)')return 'chess';
