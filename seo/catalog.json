@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provenance": "Generated presentation snapshot of the dated official-source research export. Update the source export after verification; do not maintain a second event database here.",
-  "source_verified_at": "2026-11-26",
+  "source_verified_at": "2026-11-29",
   "items": [
     {
       "id": "quayside-shanty-festival-2026",
@@ -297,8 +297,8 @@
       "sources": [
         {
           "url": "https://rammuseum.org.uk/visit/",
-          "supports": "Free general admission, regular hours, exceptional opening guidance and access to visitor information.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "supports": "Gallery 20 (Exeter's fine art collection) is closed for events from 1 to 5 December 2026. This notice concerns that gallery; the museum's regular opening hours remain separately listed. Free general admission and regular Tue–Sun hours remain stated. Numerical general-visit ages and booking rules remain TBC.",
+          "retrieval": "Current official Visit and homepage notice directly retrieved with HTTP200 and reviewed on 29 November 2026 (Europe/London), completed 2026-11-29T07:07:25.413447+00:00.",
           "previous_retrieval": "Official Visit-page body reviewed through the web tool on 30 October 2026 (Europe/London, GMT). Entry, address, weekly hours and absence of the past banner compared. No on-site access or live availability check.",
           "label": "Plan your museum visit",
           "retrieval_history": [
@@ -317,7 +317,8 @@
             "Official source body reviewed 14 November 2026 (Europe/London). Visit, homepage and accessibility pages show ordinary hours and omit both past dated notices. General admission is free. Two Blue Badge spaces require advance reservation. This does not confirm physical reopening of Gallery 20.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
           ],
           "supports_history": [
             {
@@ -347,13 +348,17 @@
               "Free museum admission, Queen Street address, Monday closure, Tuesday 10.30am–5pm and Wednesday–Sunday 10am–5pm remain stated.",
               "Living Labyrinths: Art and Fungi closes at 4.30pm on Wednesday 11 November 2026, with last entry at 3.30pm.",
               "Gallery 20 (Exeter's Fine Art Gallery) closes from noon on Thursday 12 November 2026. The museum expects it to reopen the following day; confirm access before travelling. These notices concern an exhibition and a gallery, not the whole museum."
-            ]
+            ],
+            {
+              "observed_at": "2026-11-29T07:07:25.413447+00:00",
+              "supports": "Free general admission, regular hours, exceptional opening guidance and access to visitor information."
+            }
           ]
         },
         {
           "url": "https://rammuseum.org.uk/visit/access/",
           "supports": "Regular hours, building access and Blue Badge parking arrangements.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "retrieval": "Official body retrieved and reviewed on 29 November 2026, Europe/London; actual local review completed 2026-11-29T07:07:25.413447+00:00. General hours, free admission, access and current partial-gallery notice compared. No on-site or live availability check.",
           "label": "Access and holiday opening",
           "previous_retrieval": "Official page retrieved directly with HTTP 200 and displayed body reviewed on 7 October 2026 (BST). Published visitor details, access conditions and current notices were checked. No booking transaction or on-site check was performed.",
           "retrieval_history": [
@@ -365,7 +370,8 @@
             "Official RAMM page body reviewed through the web tool on 27 October 2026 (GMT). Free entry, address, regular hours, gallery-only 28 October event notice and access/booking limitations compared. No on-site reopening or live availability check.",
             "Official source body reviewed 14 November 2026 (Europe/London). Visit, homepage and accessibility pages show ordinary hours and omit both past dated notices. General admission is free. Two Blue Badge spaces require advance reservation. This does not confirm physical reopening of Gallery 20.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
           ],
           "supports_history": [
             {
@@ -384,7 +390,7 @@
           "url": "https://rammuseum.org.uk/",
           "label": "Museum homepage and current notices",
           "supports": "Current general opening times. The expired 11–12 November notices no longer appear on the homepage.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "retrieval": "Official body retrieved and reviewed on 29 November 2026, Europe/London; actual local review completed 2026-11-29T07:07:25.413447+00:00. General hours, free admission, access and current partial-gallery notice compared. No on-site or live availability check.",
           "previous_retrieval": "Official homepage body reviewed through the web tool on 30 October 2026 (Europe/London, GMT); ordinary schedule and absence of the past banner compared. No reopening guarantee.",
           "review_note": "Previous dated gallery-closure evidence is retained in supports_history and retrieval_history; no current whole-museum closure or guaranteed gallery reopening is inferred.",
           "supports_history": [
@@ -419,37 +425,39 @@
             "Official page body reviewed through the web tool on 11 November 2026 (Europe/London, GMT), including the two current banners. No on-site access, reopening or live ticket availability check.",
             "Official source body reviewed 14 November 2026 (Europe/London). Visit, homepage and accessibility pages show ordinary hours and omit both past dated notices. General admission is free. Two Blue Badge spaces require advance reservation. This does not confirm physical reopening of Gallery 20.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
           ]
         }
       ],
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-29",
       "sheet_match": {
         "live_sheet_checked": true,
         "row_id": 5,
         "event_rows": [],
-        "reconciliation_note": "Exact existing master cell corrected, read back in native Sheet and matched in published CSV. Historical rows and event occurrences preserved.",
-        "checked_at": "2026-11-14T12:40:49+00:00",
+        "reconciliation_note": "Native master description appended with the current official Gallery20 notice; exact cells and complete published CSV read back. Existing dates, prices, numerical-age/booking TBC, events and cell formats preserved.",
+        "checked_at": "2026-11-29T07:07:25.413447+00:00",
         "published_csv_checked": true,
-        "published_csv_checked_at": "2026-11-14T12:40:49+00:00"
+        "published_csv_checked_at": "2026-11-29T07:05:31+00:00"
       },
       "limitations": [
         "Specific children's trail availability and numerical age guidance were not established in this refresh.",
         "A general place has not been converted into dated event occurrences.",
         "Past dated notices archived. Their removal from current official pages does not confirm on-site reopening."
       ],
-      "previous_verified_at": "2026-11-15",
+      "previous_verified_at": "2026-11-26",
       "review_status": "verified",
       "practical_notes": [
         "The museum lists bank-holiday closures; check exceptional opening before travelling.",
-        "Check individual gallery access before travelling."
+        "Check individual gallery access before travelling.",
+        "Gallery 20 (Exeter's fine art collection) is closed for events from 1 to 5 December 2026. This notice concerns that gallery; the museum's regular opening hours remain separately listed."
       ],
       "sheet_bindings": [
         {
           "candidate_id": "f5492124652f836e731fef31",
           "name": "RAMM – Royal Albert Memorial Museum",
           "region": "Devon",
-          "fingerprint": "86f3916d3faa735edf6dd4be5d003d669255d8c20d9c6a713d7c422619843ef0"
+          "fingerprint": "042e4a689f8b1a530cdba70aa7f91476275dc013b8f7762380e9c34733a063eb"
         }
       ],
       "review_notes": [
@@ -462,7 +470,8 @@
         "Visit, Access and homepage confirm free admission, Monday closure, Tuesday 10.30am–5pm, Wednesday–Sunday 10am–5pm, Christmas/New Year’s Eve 10am–1pm and closures on Christmas Day, Boxing Day and New Year’s Day. Two Blue Badge bays require prebooking a free permit. No individual gallery reopening verified.",
         "Visit page confirms free entry, regular museum hours and the two Blue Badge bays requiring a prebooked free permit. Christmas and New Year holiday hours are stated separately. Individual gallery status was not verified.",
         "20 November: active 21–22/28–29 November dates or ordinary visitor conditions compared with official page bodies. Existing TBC qualifications retained.",
-        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained."
+        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained.",
+        "29 November: current official Gallery20 closure for1–5December added to native master description and guide notes. No whole-museum closure, trail cancellation or guaranteed6December reopening inferred. Other provider facts and historical occurrences preserved."
       ],
       "previous_practical_notes": [
         "The museum lists bank-holiday closures; check exceptional opening before travelling.",
@@ -491,6 +500,14 @@
             "Living Labyrinths: Art and Fungi closes at 4.30pm on Wednesday 11 November 2026, with last entry at 3.30pm.",
             "Gallery 20 (Exeter's Fine Art Gallery) closes from noon on Thursday 12 November 2026. The museum expects it to reopen the following day; confirm access before travelling. These notices concern an exhibition and a gallery, not the whole museum."
           ]
+        },
+        {
+          "observed_at": "2026-11-29T07:07:25.413447+00:00",
+          "previous_notes": [
+            "The museum lists bank-holiday closures; check exceptional opening before travelling.",
+            "Check individual gallery access before travelling."
+          ],
+          "reason": "New official Gallery20 partial-closure notice"
         }
       ],
       "limitations_history": [
@@ -520,12 +537,18 @@
         {
           "verified_at": "2026-11-20",
           "superseded_at": "2026-11-26T07:53:30.528491+00:00"
+        },
+        {
+          "verified_at": "2026-11-26",
+          "superseded_at": "2026-11-29T07:07:25.413447+00:00"
         }
       ],
+      "reviewed_at": "2026-11-29T07:07:25.413447+00:00",
       "city": "Exeter",
       "notes": [
         "The museum lists bank-holiday closures; check exceptional opening before travelling.",
-        "Check individual gallery access before travelling."
+        "Check individual gallery access before travelling.",
+        "Gallery 20 (Exeter's fine art collection) is closed for events from 1 to 5 December 2026. This notice concerns that gallery; the museum's regular opening hours remain separately listed."
       ],
       "free_basis": "Free museum admission. Check individual event listings for any separate charges.",
       "indoor_basis": "Editorial classification based on the museum's indoor galleries described on its official visit page."
@@ -3200,13 +3223,15 @@
       ],
       "practical_notes": [
         "This is a self-guided ongoing trail, not a timed workshop.",
-        "The Bayeux Tapestry itself is not on display at RAMM."
+        "The Bayeux Tapestry itself is not on display at RAMM.",
+        "Gallery 20 (Exeter's fine art collection) is closed for events from 1 to 5 December 2026. This notice concerns that gallery; the museum's regular opening hours remain separately listed.",
+        "Access to individual trail stops during the gallery closure is TBC. Check with the museum before visiting; no cancellation of the digital trail is stated."
       ],
       "sources": [
         {
           "url": "https://rammuseum.org.uk/whats-on/bayeux-around-britain-digital-trail/",
           "supports": "Free twelve-stop gallery trail, about one hour, 15 September 2026–11 July 2027. Weekend museum opening 10am–5pm. Numeric age guidance and booking rule not stated.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "retrieval": "Official body retrieved and reviewed on 29 November 2026, Europe/London; actual local review completed 2026-11-29T07:07:25.413447+00:00. General hours, free admission, access and current partial-gallery notice compared. No on-site or live availability check.",
           "retrieval_history": [
             "Official organiser page reviewed on 21 October 2026. No booking, availability guarantee or on-site visit.",
             "Official provider page body reviewed on 26 October 2026 (Europe/London, GMT). Relevant dates, published hours, cost basis, age/height guidance and booking/access qualifications compared. No live availability guarantee or checkout.",
@@ -3217,35 +3242,43 @@
             "Official source body reviewed 14 November 2026 (Europe/London). RAMM programme confirms free 12-stop digital trail from 15 September 2026 through 11 July 2027, approximately one hour; visitor page confirms weekend opening 10am–5pm. No numeric ages or booking requirement published.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
           ]
         },
         {
           "url": "https://rammuseum.org.uk/visit/",
           "label": "RAMM opening times and access",
-          "supports": "Weekend gallery opening is 10am to 5pm. Museum entry is free.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "supports": "Gallery 20 (Exeter's fine art collection) is closed for events from 1 to 5 December 2026. This notice concerns that gallery; the museum's regular opening hours remain separately listed. Free general admission and regular Tue–Sun hours remain stated. Numerical general-visit ages and booking rules remain TBC.",
+          "retrieval": "Current official Visit and homepage notice directly retrieved with HTTP200 and reviewed on 29 November 2026 (Europe/London), completed 2026-11-29T07:07:25.413447+00:00.",
           "retrieval_history": [
             "Official RAMM visitor page body reviewed on 8 November 2026 (Europe/London).",
             "Official page body reviewed on 9 November 2026 (Europe/London) for the selected upcoming dates.",
             "Official source body reviewed 14 November 2026 (Europe/London). RAMM programme confirms free 12-stop digital trail from 15 September 2026 through 11 July 2027, approximately one hour; visitor page confirms weekend opening 10am–5pm. No numeric ages or booking requirement published.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
+          ],
+          "supports_history": [
+            {
+              "observed_at": "2026-11-29T07:07:25.413447+00:00",
+              "supports": "Weekend gallery opening is 10am to 5pm. Museum entry is free."
+            }
           ]
         }
       ],
       "limitations": [
         "Device requirements and numerical age suitability remain TBC."
       ],
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-29",
       "review_status": "verified_with_explicit_limitations",
       "sheet_bindings": [
         {
           "candidate_id": "41e70e7aa1893dbdaba53c41",
           "name": "Bayeux Around Britain digital trail – RAMM",
           "region": "Devon",
-          "fingerprint": "c4f0418446bdbcb8c5643f924813bd950432586890769d05b6a89fccc8bc57e4"
+          "fingerprint": "a7971201d52d68c72d01f3ee530200f525abd9d44f9d4cee015e5d1c6b234c4e"
         }
       ],
       "sheet_match": {
@@ -3254,16 +3287,16 @@
         "event_rows": [
           514
         ],
-        "reconciliation_note": "Compared exact master and events entries in the complete published CSVs against the reviewed provider details. Existing native dates and values were preserved. No new native cell read or write for this review.",
-        "checked_at": "2026-11-09T08:54:51+00:00",
-        "published_csv_checked_at": "2026-11-09T08:54:51+00:00",
+        "reconciliation_note": "Native master description appended with the current official Gallery20 notice; exact cells and complete published CSV read back. Existing dates, prices, numerical-age/booking TBC, events and cell formats preserved.",
+        "checked_at": "2026-11-29T07:07:25.413447+00:00",
+        "published_csv_checked_at": "2026-11-29T07:05:31+00:00",
         "reconciliation_history": [
           "21 October native cells and complete published CSV checked; only officially confirmed dates selected. On 26 October, added 7–8 November presentation dates covered by the existing ongoing Sheet event and reviewed provider period/hours. No native cell write or renewed native-read claim.",
           "2 November: bounded native CellData and full published CSV compared with the reviewed official body. Current values/dates, formulas, formats and validation preserved. Only the separately audited RAMM/master and Tobacco/events provenance notes changed; no native visual check or new DB/date row claimed."
         ],
         "published_csv_checked": true
       },
-      "previous_verified_at": "2026-11-15",
+      "previous_verified_at": "2026-11-26",
       "review_notes": [
         "26 October: confirmed ongoing trail period and weekend hours support 7–8 November presentation dates within existing events row514; no Sheet change.",
         "28 October weekly check: official programme and practical conditions compared with current published CSV. No new DB row or occurrence created for this existing activity.",
@@ -3275,7 +3308,8 @@
         "Official listing shows 15 September 2026–11 July 2027, a free self-guided 12-stop trail taking about an hour, and museum weekend hours 10am–5pm. Numerical ages and booking requirements unstated.",
         "RAMM confirms free 12-stop self-guided trail, advertised 15 Sep 2026–11 Jul 2027, about one hour, and ordinary weekend museum hours 10am–5pm. 28 and 29 Nov follow the published programme and museum hours. Numerical ages and booking are not stated.",
         "20 November: active 21–22/28–29 November dates or ordinary visitor conditions compared with official page bodies. Existing TBC qualifications retained.",
-        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained."
+        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained.",
+        "29 November: current official Gallery20 closure for1–5December added to native master description and guide notes. No whole-museum closure, trail cancellation or guaranteed6December reopening inferred. Other provider facts and historical occurrences preserved."
       ],
       "verification_history": [
         {
@@ -3285,11 +3319,28 @@
         {
           "verified_at": "2026-11-20",
           "superseded_at": "2026-11-26T07:53:30.528491+00:00"
+        },
+        {
+          "verified_at": "2026-11-26",
+          "superseded_at": "2026-11-29T07:07:25.413447+00:00"
+        }
+      ],
+      "reviewed_at": "2026-11-29T07:07:25.413447+00:00",
+      "practical_notes_history": [
+        {
+          "observed_at": "2026-11-29T07:07:25.413447+00:00",
+          "previous_notes": [
+            "This is a self-guided ongoing trail, not a timed workshop.",
+            "The Bayeux Tapestry itself is not on display at RAMM."
+          ],
+          "reason": "New official Gallery20 partial-closure notice"
         }
       ],
       "notes": [
         "This is a self-guided ongoing trail, not a timed workshop.",
-        "The Bayeux Tapestry itself is not on display at RAMM."
+        "The Bayeux Tapestry itself is not on display at RAMM.",
+        "Gallery 20 (Exeter's fine art collection) is closed for events from 1 to 5 December 2026. This notice concerns that gallery; the museum's regular opening hours remain separately listed.",
+        "Access to individual trail stops during the gallery closure is TBC. Check with the museum before visiting; no cancellation of the digital trail is stated."
       ],
       "free_basis": "Free digital trail.",
       "indoor_basis": "The trail runs through the museum galleries."
