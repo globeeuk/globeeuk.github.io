@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provenance": "Generated presentation snapshot of the dated official-source research export. Update the source export after verification; do not maintain a second event database here.",
-  "source_verified_at": "2026-11-29",
+  "source_verified_at": "2026-11-30",
   "items": [
     {
       "id": "quayside-shanty-festival-2026",
@@ -3207,6 +3207,20 @@
           "weekday": "Sunday",
           "start_time": "10:00",
           "end_time": "17:00"
+        },
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "weekday": "Saturday",
+          "start_time": "10:00",
+          "end_time": "17:00"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "weekday": "Sunday",
+          "start_time": "10:00",
+          "end_time": "17:00"
         }
       ],
       "indoor": true,
@@ -3231,7 +3245,7 @@
         {
           "url": "https://rammuseum.org.uk/whats-on/bayeux-around-britain-digital-trail/",
           "supports": "Free twelve-stop gallery trail, about one hour, 15 September 2026–11 July 2027. Weekend museum opening 10am–5pm. Numeric age guidance and booking rule not stated.",
-          "retrieval": "Official body retrieved and reviewed on 29 November 2026, Europe/London; actual local review completed 2026-11-29T07:07:25.413447+00:00. General hours, free admission, access and current partial-gallery notice compared. No on-site or live availability check.",
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
           "retrieval_history": [
             "Official organiser page reviewed on 21 October 2026. No booking, availability guarantee or on-site visit.",
             "Official provider page body reviewed on 26 October 2026 (Europe/London, GMT). Relevant dates, published hours, cost basis, age/height guidance and booking/access qualifications compared. No live availability guarantee or checkout.",
@@ -3243,14 +3257,15 @@
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
             "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
-            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+            "Official body retrieved and reviewed on 29 November 2026, Europe/London; actual local review completed 2026-11-29T07:07:25.413447+00:00. General hours, free admission, access and current partial-gallery notice compared. No on-site or live availability check."
           ]
         },
         {
           "url": "https://rammuseum.org.uk/visit/",
           "label": "RAMM opening times and access",
           "supports": "Gallery 20 (Exeter's fine art collection) is closed for events from 1 to 5 December 2026. This notice concerns that gallery; the museum's regular opening hours remain separately listed. Free general admission and regular Tue–Sun hours remain stated. Numerical general-visit ages and booking rules remain TBC.",
-          "retrieval": "Current official Visit and homepage notice directly retrieved with HTTP200 and reviewed on 29 November 2026 (Europe/London), completed 2026-11-29T07:07:25.413447+00:00.",
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
           "retrieval_history": [
             "Official RAMM visitor page body reviewed on 8 November 2026 (Europe/London).",
             "Official page body reviewed on 9 November 2026 (Europe/London) for the selected upcoming dates.",
@@ -3258,7 +3273,8 @@
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
             "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
-            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+            "Current official Visit and homepage notice directly retrieved with HTTP200 and reviewed on 29 November 2026 (Europe/London), completed 2026-11-29T07:07:25.413447+00:00."
           ],
           "supports_history": [
             {
@@ -3271,7 +3287,7 @@
       "limitations": [
         "Device requirements and numerical age suitability remain TBC."
       ],
-      "verified_at": "2026-11-29",
+      "verified_at": "2026-11-30",
       "review_status": "verified_with_explicit_limitations",
       "sheet_bindings": [
         {
@@ -3288,15 +3304,15 @@
           514
         ],
         "reconciliation_note": "Native master description appended with the current official Gallery20 notice; exact cells and complete published CSV read back. Existing dates, prices, numerical-age/booking TBC, events and cell formats preserved.",
-        "checked_at": "2026-11-29T07:07:25.413447+00:00",
-        "published_csv_checked_at": "2026-11-29T07:05:31+00:00",
+        "checked_at": "2026-11-30T08:52:48.378097+00:00",
+        "published_csv_checked_at": "2026-11-30T08:51:07+00:00",
         "reconciliation_history": [
           "21 October native cells and complete published CSV checked; only officially confirmed dates selected. On 26 October, added 7–8 November presentation dates covered by the existing ongoing Sheet event and reviewed provider period/hours. No native cell write or renewed native-read claim.",
           "2 November: bounded native CellData and full published CSV compared with the reviewed official body. Current values/dates, formulas, formats and validation preserved. Only the separately audited RAMM/master and Tobacco/events provenance notes changed; no native visual check or new DB/date row claimed."
         ],
         "published_csv_checked": true
       },
-      "previous_verified_at": "2026-11-26",
+      "previous_verified_at": "2026-11-29",
       "review_notes": [
         "26 October: confirmed ongoing trail period and weekend hours support 7–8 November presentation dates within existing events row514; no Sheet change.",
         "28 October weekly check: official programme and practical conditions compared with current published CSV. No new DB row or occurrence created for this existing activity.",
@@ -3309,7 +3325,8 @@
         "RAMM confirms free 12-stop self-guided trail, advertised 15 Sep 2026–11 Jul 2027, about one hour, and ordinary weekend museum hours 10am–5pm. 28 and 29 Nov follow the published programme and museum hours. Numerical ages and booking are not stated.",
         "20 November: active 21–22/28–29 November dates or ordinary visitor conditions compared with official page bodies. Existing TBC qualifications retained.",
         "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained.",
-        "29 November: current official Gallery20 closure for1–5December added to native master description and guide notes. No whole-museum closure, trail cancellation or guaranteed6December reopening inferred. Other provider facts and historical occurrences preserved."
+        "29 November: current official Gallery20 closure for1–5December added to native master description and guide notes. No whole-museum closure, trail cancellation or guaranteed6December reopening inferred. Other provider facts and historical occurrences preserved.",
+        "30November: current5–6and next12–13December dates compared with current official sources and live Sheet. Native edits/occurrences only where documented; historical dates retained. RAMM Gallery20 partial closure remains separate from the museum/trail programme."
       ],
       "verification_history": [
         {
@@ -3323,9 +3340,13 @@
         {
           "verified_at": "2026-11-26",
           "superseded_at": "2026-11-29T07:07:25.413447+00:00"
+        },
+        {
+          "verified_at": "2026-11-29",
+          "superseded_at": "2026-11-30T08:52:48.378097+00:00"
         }
       ],
-      "reviewed_at": "2026-11-29T07:07:25.413447+00:00",
+      "reviewed_at": "2026-11-30T08:52:48.378097+00:00",
       "practical_notes_history": [
         {
           "observed_at": "2026-11-29T07:07:25.413447+00:00",
@@ -3596,7 +3617,7 @@
       "price_type": "unknown",
       "price_text": "Visitor admission TBC. Food and other purchases cost extra.",
       "booking_text": "No visitor booking rule is stated. Stallholder pitch booking is separate; check for exceptions.",
-      "schedule_text": "29 November and 6 December 2026 festive markets, 10am–2.30pm. Older dated November closing-time conflicts are retained as history.",
+      "schedule_text": "Sunday 6 and Sunday 13 December 2026 festive markets, 10am–2.30pm. Historical November closing-time conflicts are separate.",
       "occurrences": [
         {
           "start": "2026-11-01",
@@ -3639,6 +3660,13 @@
           "weekday": "Sunday",
           "start_time": "10:00",
           "end_time": "14:30"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "weekday": "Sunday",
+          "start_time": "10:00",
+          "end_time": "14:30"
         }
       ],
       "indoor": null,
@@ -3652,34 +3680,36 @@
         "market"
       ],
       "practical_notes": [
-        "On 29 November the festive market runs 10am–2.30pm. Food, gifts and Christmas trees are sold separately.",
-        "6 December only: KidsCre8 workshops on The Terrace run 11am–2pm, donation based and subject to availability. Market admission and numerical age guidance remain TBC."
+        "The festive markets on 6 and 13 December run 10am–2.30pm. Food, gifts and Christmas trees are sold separately.",
+        "On 6 and 13 December, KidsCre8 workshops on The Terrace run 11am–2pm, donation based and subject to availability. Market admission, numerical ages and visitor booking remain TBC."
       ],
       "sources": [
         {
           "url": "https://www.tobaccofactory.com/sunday-market",
           "label": "Tobacco Factory market guide",
           "supports": "Published Sunday market hours are 10am–2.30pm. Visitor admission and booking terms are not specified.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
           "retrieval_history": [
             "Official source read on 11 November 2026 (Europe/London).",
             "Official source body reviewed 14 November 2026 (Europe/London). Official calendar confirms 15 and 22 November 2026 at 10am. Calendar says 2.30pm close for 15 November and the dated page says 2pm. Retain published closing-time qualification; admission, age and booking TBC.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
           ]
         },
         {
           "url": "https://www.tobaccofactory.com/whats-on?category=Market",
           "label": "Tobacco Factory market calendar",
           "supports": "Calendar lists 22 and 29 November from 10am to 2.30pm. The 22 November event text disagrees; the 29 November event text matches.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
           "retrieval_history": [
             "Official source read on 11 November 2026 (Europe/London).",
             "Official source body reviewed 14 November 2026 (Europe/London). Official calendar confirms 15 and 22 November 2026 at 10am. Calendar says 2.30pm close for 15 November and the dated page says 2pm. Retain published closing-time qualification; admission, age and booking TBC.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
           ]
         },
         {
@@ -3716,21 +3746,33 @@
           "url": "https://www.tobaccofactory.com/whats-on/festive-markets-2026-dec-6th",
           "label": "Tobacco Factory 6 December festive market",
           "supports": "Official dated 2026 page: Sunday6December10am–2.30pm; KidsCre8 donation-based workshops11am–2pm subject to availability.",
-          "retrieval": "Official body retrieved and reviewed26November2026, Europe/London."
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
+          "retrieval_history": [
+            "Official body retrieved and reviewed26November2026, Europe/London."
+          ]
+        },
+        {
+          "url": "https://www.tobaccofactory.com/whats-on/festive-markets-2026-dec-13th",
+          "label": "Tobacco Factory 13 December festive market",
+          "supports": "Dated Sunday 13 December 2026: 10am–2.30pm, with donation-based KidsCre8 workshops 11am–2pm subject to availability.",
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
+          "retrieval_history": [
+            "Official dated body retrieved and reviewed30November2026, completed 2026-11-30T08:52:48.378097+00:00."
+          ]
         }
       ],
       "limitations": [
-        "Unstated prices, numerical ages, entry/access rules and exceptional changes remain TBC.",
-        "Official closing times conflict: 2pm on dated pages versus 2.30pm on the calendar/general guide. No closing time is confirmed."
+        "Historical15/22November closing-time conflicts remain in the previous research. Dated6and13December pages agree with the calendar on10am–2.30pm.",
+        "Unstated admission fees, numerical ages and visitor booking rules remain TBC."
       ],
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-30",
       "review_status": "verified_with_explicit_limitations",
       "sheet_bindings": [
         {
           "candidate_id": "70adf53aba5f3888bfb41dc6",
           "name": "Tobacco Factory Sunday Market",
           "region": "Bristol",
-          "fingerprint": "a66404f7d5e046926aaf0bb258958621bfef5787c81cd507f54a46287b52a816"
+          "fingerprint": "8ce668c46a85bc47028f1c2294590bf58d17b2bef94d0ef9abd0bcdcc4de6832"
         }
       ],
       "sheet_match": {
@@ -3749,9 +3791,9 @@
           507
         ],
         "published_csv_checked": true,
-        "checked_at": "2026-11-26T07:53:30.528491+00:00",
-        "published_csv_checked_at": "2026-11-26T07:51:47+00:00",
-        "reconciliation_note": "Native 시트1 I250 and N250 saved and re-read; complete published master/events CSVs compared. Historical rows preserved.",
+        "checked_at": "2026-11-30T08:52:48.378097+00:00",
+        "published_csv_checked_at": "2026-11-30T08:51:07+00:00",
+        "reconciliation_note": "Exact native master cells and new Whiteladies rows1533/1534 read back; fresh full public CSV matches. Existing rows and native structure preserved.",
         "reconciliation_history": [
           "The I250 and N250 clarification matches the native readback and published master; existing dated events were retained.",
           "Native master I250 and N250 read back with original cell metadata, then matched against the full published CSV. Dated rows were preserved."
@@ -3796,7 +3838,7 @@
         }
       ],
       "previous_schedule_text": "Sundays, 10am–2.30pm. 1 and 8 November 2026 follow the published weekly schedule, not separate dated confirmations.",
-      "previous_verified_at": "2026-11-15",
+      "previous_verified_at": "2026-11-26",
       "review_notes": [
         "28 October weekly check: official programme and practical conditions compared with current published CSV. No new DB row or occurrence created for this existing activity.",
         "2 November: relevant current and next-weekend official sources rechecked and exact native records reconciled; fees, numerical ages and booking conditions not stated by the organiser remain TBC. Historical occurrences retained.",
@@ -3806,7 +3848,8 @@
         "Dated event bodies give 10am–2pm for 15 and 22 November. Calendar and general market guide give 10am–2.30pm; the 22 November metadata also gives 2.30pm. Both closing times remain TBC. Admission, numerical ages and visitor booking unspecified. Pitch booking and café hours are separate.",
         "The 22 Nov calendar says 2.30pm and the dated body 2pm; 10am start is consistent. The 29 Nov Festive Markets dated listing and calendar both give 10am–2.30pm. No visitor fee, numeric ages or booking rule is published. Stallholder pitch booking is separate.",
         "20 November: active 21–22/28–29 November dates or ordinary visitor conditions compared with official page bodies. Existing TBC qualifications retained.",
-        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained."
+        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained.",
+        "30November: current5–6and next12–13December dates compared with current official sources and live Sheet. Native edits/occurrences only where documented; historical dates retained. RAMM Gallery20 partial closure remains separate from the museum/trail programme."
       ],
       "schedule_history": [
         "Sunday 1 and 8 November 2026, from 10am. Closing time TBC: dated event pages say 2pm, but the calendar and general market guide say 2.30pm; confirm before travelling.",
@@ -3822,11 +3865,34 @@
         {
           "verified_at": "2026-11-20",
           "superseded_at": "2026-11-26T07:53:30.528491+00:00"
+        },
+        {
+          "verified_at": "2026-11-26",
+          "superseded_at": "2026-11-30T08:52:48.378097+00:00"
+        }
+      ],
+      "reviewed_at": "2026-11-30T08:52:48.378097+00:00",
+      "practical_notes_history": [
+        {
+          "observed_at": "2026-11-30T08:52:48.378097+00:00",
+          "notes": [
+            "On 29 November the festive market runs 10am–2.30pm. Food, gifts and Christmas trees are sold separately.",
+            "6 December only: KidsCre8 workshops on The Terrace run 11am–2pm, donation based and subject to availability. Market admission and numerical age guidance remain TBC."
+          ]
+        }
+      ],
+      "limitations_history": [
+        {
+          "observed_at": "2026-11-30T08:52:48.378097+00:00",
+          "limitations": [
+            "Unstated prices, numerical ages, entry/access rules and exceptional changes remain TBC.",
+            "Official closing times conflict: 2pm on dated pages versus 2.30pm on the calendar/general guide. No closing time is confirmed."
+          ]
         }
       ],
       "notes": [
-        "On 29 November the festive market runs 10am–2.30pm. Food, gifts and Christmas trees are sold separately.",
-        "6 December only: KidsCre8 workshops on The Terrace run 11am–2pm, donation based and subject to availability. Market admission and numerical age guidance remain TBC."
+        "The festive markets on 6 and 13 December run 10am–2.30pm. Food, gifts and Christmas trees are sold separately.",
+        "On 6 and 13 December, KidsCre8 workshops on The Terrace run 11am–2pm, donation based and subject to availability. Market admission, numerical ages and visitor booking remain TBC."
       ]
     },
     {
@@ -3842,7 +3908,7 @@
       "price_type": "unknown",
       "price_text": "Visitor admission TBC. Purchases cost extra.",
       "booking_text": "Visitor booking requirements TBC; check the organiser before travelling.",
-      "schedule_text": "Saturdays, 8.30am–1pm. 21 and 28 November 2026 follow the published weekly schedule.",
+      "schedule_text": "Saturday 5 and Saturday 12 December 2026, 8.30am–1pm, following the organiser’s regular Saturday schedule.",
       "occurrences": [
         {
           "start": "2026-10-31",
@@ -3878,6 +3944,20 @@
           "weekday": "Saturday",
           "start_time": "08:30",
           "end_time": "13:00"
+        },
+        {
+          "start": "2026-12-05",
+          "end": "2026-12-05",
+          "weekday": "Saturday",
+          "start_time": "08:30",
+          "end_time": "13:00"
+        },
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "weekday": "Saturday",
+          "start_time": "08:30",
+          "end_time": "13:00"
         }
       ],
       "indoor": null,
@@ -3898,7 +3978,7 @@
         {
           "url": "https://www.wrmcic.co.uk/home",
           "supports": "Organiser lists every Saturday, 08:30–13:00, at Whiteladies/Apsley Road BS8 2ST, with local food and some crafts/plants. Selected dates follow that rule. Admission, age and visitor booking conditions are unstated.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
           "retrieval_history": [
             "Official organiser page body reviewed on 26 October 2026 (GMT). No booking transaction, live-availability guarantee or visit.",
             "Official provider page body reviewed on 28 October 2026 (Europe/London, GMT) for the upcoming weekend: dates/hours, price basis, age guidance and booking conditions compared. Older dated exceptions remain historical, not newly reverified. No live capacity guarantee or checkout.",
@@ -3908,21 +3988,22 @@
             "Official source body reviewed 14 November 2026 (Europe/London). Organiser confirms regular Saturday 8.30am–1pm at Whiteladies/Apsley Road; 21 November follows recurring schedule. General admission, numerical ages and booking remain TBC.",
             "Displayed official body reviewed on 15 November 2026 (Europe/London).",
             "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
+            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee.",
+            "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee."
           ]
         }
       ],
       "limitations": [
         "Unstated prices, numerical ages, entry/access rules and exceptional changes remain TBC."
       ],
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-30",
       "review_status": "verified_with_explicit_limitations",
       "sheet_bindings": [
         {
           "candidate_id": "495b4fa37dc45be5a9b06f6c",
           "name": "Whiteladies Road Market",
           "region": "Bristol",
-          "fingerprint": "2a22eb51b4b47cdcfb087b81620905386bf1f7801b8ee75f64e011db1499ab71"
+          "fingerprint": "e07c0ee23e2ee44ed488157144cfb47f0d7b547575247e672fb5710b8e816098"
         }
       ],
       "sheet_match": {
@@ -3935,15 +4016,15 @@
           495,
           496
         ],
-        "published_csv_checked_at": "2026-11-09T08:54:51+00:00",
-        "reconciliation_note": "Compared exact master and events entries in the complete published CSVs against the reviewed provider details. Existing native dates and values were preserved. No new native cell read or write for this review.",
+        "published_csv_checked_at": "2026-11-30T08:51:07+00:00",
+        "reconciliation_note": "Exact native master cells and new Whiteladies rows1533/1534 read back; fresh full public CSV matches. Existing rows and native structure preserved.",
         "reconciliation_history": [
           "Existing exact master and dated events compared in complete published CSV after official-source review. No native cell write or fresh native read claimed; no new DB row or region.",
           "2 November: bounded native CellData and full published CSV compared with the reviewed official body. Current values/dates, formulas, formats and validation preserved. Only the separately audited RAMM/master and Tobacco/events provenance notes changed; no native visual check or new DB/date row claimed."
         ],
-        "checked_at": "2026-11-09T08:54:51+00:00"
+        "checked_at": "2026-11-30T08:52:48.378097+00:00"
       },
-      "previous_verified_at": "2026-11-15",
+      "previous_verified_at": "2026-11-26",
       "review_notes": [
         "28 October weekly check: official programme and practical conditions compared with current published CSV. No new DB row or occurrence created for this existing activity.",
         "2 November: relevant current and next-weekend official sources rechecked and exact native records reconciled; fees, numerical ages and booking conditions not stated by the organiser remain TBC. Historical occurrences retained.",
@@ -3953,7 +4034,8 @@
         "Organiser confirms Saturday 8.30am–1pm at Whiteladies Road and Apsley Road; 21 November follows the recurring schedule. Admission, numerical age guidance and visitor booking unstated.",
         "The organiser confirms the recurring 8.30am–1pm Saturday market at Whiteladies and Apsley Road. 21 and 28 Nov follow this schedule; visitor pricing, numeric age and booking are not stated.",
         "20 November: active 21–22/28–29 November dates or ordinary visitor conditions compared with official page bodies. Existing TBC qualifications retained.",
-        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained."
+        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained.",
+        "30November: current5–6and next12–13December dates compared with current official sources and live Sheet. Native edits/occurrences only where documented; historical dates retained. RAMM Gallery20 partial closure remains separate from the museum/trail programme."
       ],
       "schedule_history": [
         "Saturdays, 8.30am–1pm. 31 October and 7 November 2026 follow the published weekly schedule, not separate dated confirmations."
@@ -3966,8 +4048,13 @@
         {
           "verified_at": "2026-11-20",
           "superseded_at": "2026-11-26T07:53:30.528491+00:00"
+        },
+        {
+          "verified_at": "2026-11-26",
+          "superseded_at": "2026-11-30T08:52:48.378097+00:00"
         }
       ],
+      "reviewed_at": "2026-11-30T08:52:48.378097+00:00",
       "notes": [
         "Predominantly local food, rather than a street-food event.",
         "Dates follow the regular Saturday schedule; check for cancellations."
@@ -4849,127 +4936,6 @@
       "indoor_basis": "The programme takes place inside the named venue."
     },
     {
-      "id": "bristol-on-ice-harbourside-2026",
-      "name": "Bristol on Ice – Harbourside Ice Rink",
-      "kind": "event",
-      "region": "Bristol",
-      "city": "Bristol",
-      "locality": "Bristol Harbourside",
-      "address": "Amphitheatre, Bristol Harbour, Bristol",
-      "description": "An ice rink at the Harbourside Christmas event, with rides and food stalls nearby.",
-      "price_type": "paid",
-      "price_text": "Free site entry. Skating: child £12.95, adult £14.95 or family (two adults and two children) £49.95. Skate aid £5.",
-      "age_text": "Skaters must be 5 or older. Under-15s need an accompanying adult. Ask which ticket to select for age 17, which appears in both price bands.",
-      "booking_text": "Advance online booking is recommended for skating. Free site entry needs no ticket. Slot availability is TBC.",
-      "schedule_text": "28–29 November and 5–6 December 2026, noon–10pm. Hourly skating sessions; last session 9–10pm.",
-      "occurrences": [
-        {
-          "start": "2026-11-28",
-          "end": "2026-11-28",
-          "weekday": "Saturday",
-          "start_time": "12:00",
-          "end_time": "22:00"
-        },
-        {
-          "start": "2026-11-29",
-          "end": "2026-11-29",
-          "weekday": "Sunday",
-          "start_time": "12:00",
-          "end_time": "22:00"
-        },
-        {
-          "start": "2026-12-05",
-          "end": "2026-12-05",
-          "weekday": "Saturday",
-          "start_time": "12:00",
-          "end_time": "22:00"
-        },
-        {
-          "start": "2026-12-06",
-          "end": "2026-12-06",
-          "weekday": "Sunday",
-          "start_time": "12:00",
-          "end_time": "22:00"
-        }
-      ],
-      "indoor": null,
-      "rainy_day": {
-        "suitable": null,
-        "basis": "Outdoor event; roof cover for the rink is unconfirmed.",
-        "classification": "Check weather"
-      },
-      "tags": [
-        "weekend",
-        "family",
-        "skating"
-      ],
-      "practical_notes": [
-        "Rink cover is TBC. The organiser points to Millennium Square Car Park, BS1 5LL. Check parking charges separately.",
-        "The festival runs to 27 December, with closures on 30 November and Christmas Day."
-      ],
-      "sources": [
-        {
-          "url": "https://crowleisuregroup.co.uk/bristol-on-ice/",
-          "label": "Crow Leisure event and visitor information",
-          "supports": "Confirms 2026 opening weekend, venue, noon–10pm, 9pm last session, published prices and closures.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
-          "retrieval_history": [
-            "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
-          ]
-        },
-        {
-          "url": "https://crowleisuregroup.co.uk/product/bristol-on-ice-ice-skating/",
-          "label": "Crow Leisure skating tickets and conditions",
-          "supports": "Lists the £12.95, £14.95 and £49.95 fares, £5 skate aids, minimum age five, under-15 adult accompaniment, hourly slots and the nearby car park.",
-          "retrieval": "Official body retrieved and reviewed on 26 November 2026, Europe/London. No booking or availability guarantee.",
-          "retrieval_history": [
-            "Official page body reviewed on 16 November 2026 (Europe/London).",
-            "Official source body reviewed on 20 November 2026 (Europe/London). Published conditions compared; no booking or availability guarantee."
-          ]
-        }
-      ],
-      "verified_at": "2026-11-26",
-      "review_status": "verified_with_explicit_limitations",
-      "sheet_match": {
-        "live_sheet_checked": true,
-        "row_id": 377,
-        "event_rows": [
-          723
-        ],
-        "published_csv_checked": true,
-        "checked_at": "2026-11-16T07:03:41+00:00",
-        "published_csv_checked_at": "2026-11-16T07:03:41+00:00",
-        "reconciliation_note": "Existing exact master and opening-weekend event row read back in the native Sheet and complete published CSV. Under-15 accompaniment and advance booking wording corrected in N377."
-      },
-      "sheet_bindings": [
-        {
-          "candidate_id": "dabe771462e9208c5b903ab0",
-          "name": "Bristol on Ice – Harbourside Ice Rink",
-          "region": "Bristol",
-          "fingerprint": "4240c184ad918a986882a5759417aa21fbd5a1776ca020e5834406543f6bb06b"
-        }
-      ],
-      "verification_history": [
-        {
-          "verified_at": "2026-11-16",
-          "superseded_at": "2026-11-20T08:14:09.277056+00:00"
-        },
-        {
-          "verified_at": "2026-11-20",
-          "superseded_at": "2026-11-26T07:53:30.528491+00:00"
-        }
-      ],
-      "review_notes": [
-        "20 November: active 21–22/28–29 November dates or ordinary visitor conditions compared with official page bodies. Existing TBC qualifications retained.",
-        "26 November: active 28–29 November and 5–6 December facts compared with current official bodies; existing TBC qualifications retained."
-      ],
-      "notes": [
-        "Rink cover is TBC. The organiser points to Millennium Square Car Park, BS1 5LL. Check parking charges separately.",
-        "The festival runs to 27 December, with closures on 30 November and Christmas Day."
-      ]
-    },
-    {
       "id": "exeter-cathedral-christingle-2026-11-28",
       "name": "Christingle Service 2026 – Exeter Cathedral",
       "kind": "event",
@@ -5277,7 +5243,7 @@
         "wellbeing",
         "craft"
       ],
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-30",
       "review_status": "verified_with_explicit_limitations",
       "occurrences": [
         {
@@ -5297,7 +5263,10 @@
           "url": "https://exeterphoenix.org.uk/events/mind-over-mayhem/",
           "label": "Exeter Phoenix dated programme",
           "supports": "Sunday6December2026; free daytime Wellness Unplugged11am–4pm; family crafts, films and dance; Auditorium venue. Evening music£25 plus ticketing charge is separate.",
-          "retrieval": "Official current body retrieved and reviewed26November2026, Europe/London."
+          "retrieval": "Official source body reviewed30November2026 (Europe/London), completed 2026-11-30T08:52:48.378097+00:00. Published applicable dates, hours, prices, ages and booking conditions compared; TBC retained. No on-site or live capacity check.",
+          "retrieval_history": [
+            "Official current body retrieved and reviewed26November2026, Europe/London."
+          ]
         }
       ],
       "sheet_bindings": [
@@ -5315,11 +5284,23 @@
           261
         ],
         "published_csv_checked": true,
-        "checked_at": "2026-11-26T07:51:47+00:00",
-        "reconciliation_note": "Existing master and exact6December event match the official daytime programme; no new Sheet row."
+        "checked_at": "2026-11-30T08:52:48.378097+00:00",
+        "reconciliation_note": "Existing master and exact6December event match the official daytime programme; no new Sheet row.",
+        "published_csv_checked_at": "2026-11-30T08:51:07+00:00"
       },
       "limitations": [
         "Numerical age guidance and daytime booking requirements TBC."
+      ],
+      "verification_history": [
+        {
+          "verified_at": "2026-11-26",
+          "superseded_at": "2026-11-30T08:52:48.378097+00:00"
+        }
+      ],
+      "previous_verified_at": "2026-11-26",
+      "reviewed_at": "2026-11-30T08:52:48.378097+00:00",
+      "review_notes": [
+        "30November: current5–6and next12–13December dates compared with current official sources and live Sheet. Native edits/occurrences only where documented; historical dates retained. RAMM Gallery20 partial closure remains separate from the museum/trail programme."
       ],
       "notes": [
         "The venue page headline spans11am–11pm; its free daytime schedule is11am–4pm. The evening concert is a separate paid event.",
