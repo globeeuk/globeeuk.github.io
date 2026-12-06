@@ -426,7 +426,8 @@ def build(catalog_path, output, as_of, production=False):
             manifest["pages"].append(entry)
             region_pages.append(entry)
             scope = " across this weekend and next" if slug == "this-weekend" else ""
-            guide_links.append(f'<a class="guide-link" href="{route}"><h2>{esc(info["short"])}</h2><p>{esc(info["intro"])}</p><span>{len(selected)} checked choices{scope} <span aria-hidden="true">→</span></span></a>')
+            noun = "choice" if len(selected) == 1 else "choices"
+            guide_links.append(f'<a class="guide-link" href="{route}"><h2>{esc(info["short"])}</h2><p>{esc(info["intro"])}</p><span>{len(selected)} checked {noun}{scope} <span aria-hidden="true">→</span></span></a>')
             if indexable:
                 ET.SubElement(ET.SubElement(sitemap, "url"), "loc").text = PUBLIC_BASE + route
         for route, title, description, summary in region.get("extra_hub_links", ()):
