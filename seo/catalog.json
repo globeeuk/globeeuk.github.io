@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provenance": "Generated presentation snapshot of the dated official-source research export. Update the source export after verification; do not maintain a second event database here.",
-  "source_verified_at": "2026-12-08",
+  "source_verified_at": "2026-12-10",
   "items": [
     {
       "id": "quayside-shanty-festival-2026",
@@ -5447,83 +5447,6 @@
       "indoor_basis": "The official page names the Auditorium at Exeter Phoenix."
     },
     {
-      "id": "exeter-phoenix-family-xmas-stocking-2026-12-12",
-      "name": "Family Workshop: Xmas Stocking – Exeter Phoenix",
-      "kind": "event",
-      "region": "Devon",
-      "city": "Exeter",
-      "locality": "Exeter city centre",
-      "price_type": "paid",
-      "indoor": true,
-      "rainy_day": {
-        "suitable": true,
-        "basis": "Official event page names an indoor Exeter Phoenix studio or auditorium.",
-        "classification": "Dated indoor event, not general venue admission"
-      },
-      "tags": [
-        "weekend",
-        "family"
-      ],
-      "verified_at": "2026-12-07",
-      "reviewed_at": "2026-12-07T19:01:06.819844+00:00",
-      "review_status": "verified_with_explicit_limitations",
-      "sources": [
-        {
-          "url": "https://exeterphoenix.org.uk/events/family-workshop-xmas-stocking/",
-          "retrieval": "Official current event body retrieved 2026-12-07T19:01:06.599039+00:00; reviewed 2026-12-07T19:01:06.819844+00:00. No booking transaction or live capacity guarantee.",
-          "supports": "12 December 2026, 10am–1pm, Top Studio, ages6+, stocking craft using fabric/felt and stitching/glue; stated adult/pair/additional-person prices and separate £1.50 ticketing charge. Book Now is provided; live places and accompaniment not established."
-        }
-      ],
-      "sheet_bindings": [
-        {
-          "candidate_id": "a5bfc36da8ad25ce38f63a50",
-          "name": "Family Workshop: Xmas Stocking – Exeter Phoenix",
-          "region": "Devon",
-          "fingerprint": "189f0e261bdd7e0020494134b1d06cf7510c5a0bd6c207ca6b61c07c9048bbc7"
-        }
-      ],
-      "sheet_match": {
-        "live_sheet_checked": true,
-        "row_id": 304,
-        "published_csv_checked": true,
-        "checked_at": "2026-12-07T19:01:06.819844+00:00",
-        "published_csv_checked_at": "2026-12-07T18:40:18+00:00",
-        "reconciliation_note": "Exact native master/event cells read and matched against the fresh complete public CSV. Existing facts are consistent; no native Sheet write was needed. Historical dates and formula cells preserved.",
-        "event_rows": [
-          587
-        ]
-      },
-      "description": "Make and personalise a Christmas stocking with fabric and felt, using stitching or glue.",
-      "address": "Top Studio, Exeter Phoenix, Gandy Street, Exeter EX4 3LS",
-      "age_text": "Ages 6+; upper age and adult-accompaniment rules TBC.",
-      "price_text": "£18 per adult or £24 per pair; £12 per additional person in a group of three. A £1.50 ticketing system charge applies; check the booking total.",
-      "booking_text": "Book the dated workshop via the official page. Remaining places and adult-accompaniment rules TBC.",
-      "schedule_text": "Saturday 12 December 2026, 10am–1pm.",
-      "occurrences": [
-        {
-          "start": "2026-12-12",
-          "end": "2026-12-12",
-          "weekday": "Saturday",
-          "start_time": "10:00",
-          "end_time": "13:00"
-        }
-      ],
-      "practical_notes": [
-        "Materials can be stitched or glued; no sewing experience is needed."
-      ],
-      "limitations": [
-        "Remaining places, upper age and accompaniment rules TBC."
-      ],
-      "review_notes": [
-        "This card is the confirmed 12 December workshop. The older, unconfirmed 21 November entry remains historical and excluded.",
-        "The official page states a £1.50 ticketing system charge without establishing its per-ticket or per-order basis."
-      ],
-      "notes": [
-        "Materials can be stitched or glued; no sewing experience is needed."
-      ],
-      "indoor_basis": "Official event page names an indoor Exeter Phoenix studio or auditorium."
-    },
-    {
       "id": "exeter-phoenix-yeti-2026",
       "name": "Yeti – Exeter Phoenix",
       "kind": "event",
@@ -5541,14 +5464,14 @@
         "weekend",
         "family"
       ],
-      "verified_at": "2026-12-07",
-      "reviewed_at": "2026-12-07T19:01:06.819844+00:00",
+      "verified_at": "2026-12-10",
+      "reviewed_at": "2026-12-10T07:07:03.851994+00:00",
       "review_status": "verified_with_explicit_limitations",
       "sources": [
         {
           "url": "https://exeterphoenix.org.uk/events/yeti/",
-          "retrieval": "Official current event body retrieved 2026-12-07T19:01:06.798602+00:00; reviewed 2026-12-07T19:01:06.819844+00:00. No booking transaction or live capacity guarantee.",
-          "supports": "2026 public performances on13/20December at13:30 and16:00,20December13:30 Peak and16:00 BSL; Auditorium venue; off-peak/peak concession and family prices; separate£1.50 ticketing charge. No numerical age or runtime published."
+          "retrieval": "Official current body retrieved 2026-12-10T07:02:27.391533+00:00; relevant claims reviewed2026-12-10T07:07:03.851994+00:00. No booking transaction or capacity guarantee.",
+          "supports": "2026 public performances on13/20December at13:30 and16:00;20December13:30 Peak and16:00 BSL; suitable for all, especially5+; approximate running time70minutes. Existing off-peak/peak prices, Auditorium and separate£1.50 ticketing charge unchanged. Exact finish not inferred."
         }
       ],
       "sheet_bindings": [
@@ -5556,16 +5479,16 @@
           "candidate_id": "6dc09259b7d9add60d23c7ee",
           "name": "Yeti – Exeter Phoenix",
           "region": "Devon",
-          "fingerprint": "ee9fd7a9e3e27954ea46524ea0ec9245a49614db98238f87e163b56361a154a1"
+          "fingerprint": "f5f294904e909a3f3598a3f2a404ffd04814881c37dc39cdb16fc3406fb62c1b"
         }
       ],
       "sheet_match": {
         "live_sheet_checked": true,
         "row_id": 176,
         "published_csv_checked": true,
-        "checked_at": "2026-12-07T19:01:06.819844+00:00",
-        "published_csv_checked_at": "2026-12-07T18:40:18+00:00",
-        "reconciliation_note": "Exact native master/event cells read and matched against the fresh complete public CSV. Existing facts are consistent; no native Sheet write was needed. Historical dates and formula cells preserved.",
+        "checked_at": "2026-12-10T07:07:03.851994+00:00",
+        "published_csv_checked_at": "2026-12-10T07:05:07+00:00",
+        "reconciliation_note": "Native N176 changed only to add non-restrictive5+ guidance and approximate70minute duration; native readback and complete publishedCSV match. Numeric age_min remainsTBC rather than turning recommended5+ into an admission restriction. All price/date formulas/history preserved.",
         "event_rows": [
           233,
           234
@@ -5573,10 +5496,10 @@
       },
       "description": "Quirk Theatre’s festive family show about an unexpected new neighbour and a winter adventure.",
       "address": "Auditorium, Exeter Phoenix, Gandy Street, Exeter EX4 3LS",
-      "age_text": "Advertised for families; numerical age guidance TBC.",
+      "age_text": "Suitable for all ages; the organiser recommends it especially for ages 5+. This is guidance, not a strict minimum age.",
       "price_text": "Off-peak £15 (£12 concession), family £50; peak £17 (£14 concession), family £55. A £1.50 ticketing system charge applies; check the chosen performance.",
       "booking_text": "Book a dated public performance. Family-ticket composition, accompaniment rules and remaining places TBC.",
-      "schedule_text": "Sunday 13 and Sunday 20 December 2026, 1.30pm and 4pm each day; running time and finish TBC.",
+      "schedule_text": "Sunday 13 and Sunday 20 December 2026, 1.30pm and 4pm each day; approximate running time 70 minutes, exact finish TBC.",
       "occurrences": [
         {
           "start": "2026-12-13",
@@ -5606,18 +5529,43 @@
       "practical_notes": [
         "13 December: 1.30pm and 4pm public performances.",
         "20 December: 1.30pm is marked Peak; 4pm is marked BSL. Check the price of the chosen performance.",
-        "Running time and finish TBC; confirm with the venue."
+        "Approximate running time: 70 minutes. Exact finish and any interval arrangements TBC; confirm with the venue."
       ],
       "limitations": [
-        "Numerical age, duration, family-ticket composition, adult-accompaniment rules and live places TBC."
+        "Family-ticket composition, adult-accompaniment rules, interval, exact finish and live places TBC."
       ],
       "review_notes": [
-        "School-only performances and the competition closed on3December are excluded. End times are not inferred from start times."
+        "School-only performances and the competition closed on3December are excluded. End times are not inferred from start times.",
+        "10December material source change: numerical age guidance and approximate runtime are now published. Approximate runtime does not establish a confirmed event end time."
       ],
+      "verification_history": [
+        {
+          "verified_at": "2026-12-07",
+          "reviewed_at": "2026-12-07T19:01:06.819844+00:00",
+          "sources": [
+            {
+              "url": "https://exeterphoenix.org.uk/events/yeti/",
+              "retrieval": "Official current event body retrieved 2026-12-07T19:01:06.798602+00:00; reviewed 2026-12-07T19:01:06.819844+00:00. No booking transaction or live capacity guarantee.",
+              "supports": "2026 public performances on13/20December at13:30 and16:00,20December13:30 Peak and16:00 BSL; Auditorium venue; off-peak/peak concession and family prices; separate£1.50 ticketing charge. No numerical age or runtime published."
+            }
+          ],
+          "age_text": "Advertised for families; numerical age guidance TBC.",
+          "schedule_text": "Sunday 13 and Sunday 20 December 2026, 1.30pm and 4pm each day; running time and finish TBC.",
+          "practical_notes": [
+            "13 December: 1.30pm and 4pm public performances.",
+            "20 December: 1.30pm is marked Peak; 4pm is marked BSL. Check the price of the chosen performance.",
+            "Running time and finish TBC; confirm with the venue."
+          ],
+          "limitations": [
+            "Numerical age, duration, family-ticket composition, adult-accompaniment rules and live places TBC."
+          ]
+        }
+      ],
+      "previous_verified_at": "2026-12-07",
       "notes": [
         "13 December: 1.30pm and 4pm public performances.",
         "20 December: 1.30pm is marked Peak; 4pm is marked BSL. Check the price of the chosen performance.",
-        "Running time and finish TBC; confirm with the venue."
+        "Approximate running time: 70 minutes. Exact finish and any interval arrangements TBC; confirm with the venue."
       ],
       "indoor_basis": "Official event page names an indoor Exeter Phoenix studio or auditorium."
     }
