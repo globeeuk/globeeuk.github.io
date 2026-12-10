@@ -536,6 +536,87 @@
       "instagram": "merakiartschool",
       "instagram_source": "https://www.merakiartschool.co.uk/arty-parties-bespoke-workshops",
       "instagram_note": "Official website-linked account. Mobile party delivery and current rates must be agreed separately; the page includes older dates."
+    },
+    {
+      "id": "drakes-farm",
+      "group": "package",
+      "name": "Drakes Farm · farm & messy play party",
+      "area": "Crockernwell · near Exeter EX6 6NP",
+      "offer": "Farm, messy play and craft birthday parties",
+      "price": "From £13.50 per child",
+      "basis": "Plus a £50 private hire fee · animal feeding April to October only",
+      "party_facts": {
+        "Ages": "0–7 years",
+        "Min children": "13",
+        "Max children": "25"
+      },
+      "included": "A traditional party tea for the children, with Little Farmers animal time, messy play or crafts. Four packages run from £13.50 to £20 per child.",
+      "check": "In winter only the messy play and craft party is listed (£15.99 per child); the animal feeding packages run April to October. Adult food must be pre-ordered and is quoted separately. Parties are arranged by email; no online party booking form is listed. The farm opens for booked sessions only, not as a drop-in café.",
+      "url": "https://www.drakesfarm.net/birthdays",
+      "venue_url": "https://www.drakesfarm.net/",
+      "email": "info@drakesfarm.net",
+      "source_review": {
+        "checked": "2026-12-10",
+        "sources": [
+          "https://www.drakesfarm.net/birthdays",
+          "https://www.drakesfarm.net/"
+        ],
+        "qualification": "Prices, 13–25 children, 0–7 ages, the £50 private hire fee and seasonal limits are from the official party page. Adult food prices, live dates and a party phone line are not published. No provider contact or booking was made."
+      }
+    },
+    {
+      "id": "custard-town",
+      "group": "package",
+      "name": "Custard Town · exclusive play-space hire",
+      "area": "City centre · Exeter",
+      "offer": "Exclusive hire of an inclusive play space and café area",
+      "price": "From £125 for the group",
+      "basis": "Two-hour exclusive hire · 3–5pm £125 · afternoon £175 · morning £200",
+      "party_facts": {
+        "Ages": "Play space for 0–6",
+        "Party time": "2 hours",
+        "Max guests": "54 incl. adults"
+      },
+      "included": "Two hours’ exclusive use of the play space and café area, with jugs of squash or water, cups, plates and kitchen access. Bring your own food and cake; it is a nut-free venue.",
+      "check": "Bookings are non-refundable once confirmed and are paid in full. Socks are needed for everyone in the play areas, and glitter and confetti are not allowed. The official site lists two addresses (148–149 Fore Street EX4 3AN and Unit 27 Guildhall Shopping Centre EX4 3HP), so confirm where your party takes place. No smaller open-play party price is published at the moment.",
+      "url": "https://www.eci.org.uk/birthday-party-information/",
+      "venue_url": "https://www.eci.org.uk/projects/custard-town",
+      "terms": "https://www.eci.org.uk/birthday-party-information/birthday-party-terms-conditions",
+      "terms_label": "Party terms",
+      "source_review": {
+        "checked": "2026-12-10",
+        "sources": [
+          "https://www.eci.org.uk/birthday-party-information/",
+          "https://www.eci.org.uk/projects/custard-town",
+          "https://www.eci.org.uk/birthday-party-information/birthday-party-terms-conditions"
+        ],
+        "qualification": "Slot prices, 54-person limit, food rules and refund terms are from the official party page and terms. The 0–6 age range describes the play space, not a party rule. An earlier £50 open-play party is not on the current page. The site gives two different addresses. No provider contact or booking was made."
+      }
+    },
+    {
+      "id": "craft-ventures",
+      "group": "package",
+      "name": "Craft-Ventures · craft café party",
+      "area": "Exeter · confirm address",
+      "offer": "Birthday party and private event hire at a craft café",
+      "price": "Ask for a quote",
+      "basis": "Party prices are not published online · enquire by phone",
+      "party_facts": {
+        "Ages": null,
+        "Max guests": null
+      },
+      "included": "A walk-in craft café that also takes birthday parties and private event hire.",
+      "check": "Ask about ages, guest numbers, timings, what crafts and food are included, and the total price. The booking page does not publish an address, so confirm the location when you call.",
+      "url": "https://bookwhen.com/craft-ventures",
+      "venue_url": "https://bookwhen.com/craft-ventures",
+      "phone": "+447470342465",
+      "source_review": {
+        "checked": "2026-12-10",
+        "sources": [
+          "https://bookwhen.com/craft-ventures"
+        ],
+        "qualification": "The official booking page says parties are by phone enquiry only. Price, ages, capacity and the street address are not published there; a Heavitree location appears only in third-party sources. No provider contact or booking was made."
+      }
     }
   ],
   "photos": [

@@ -56,3 +56,15 @@ test('Birthday planning has valid breadcrumbs and crawlable links from the Exete
  assert.match(html,/href="\/exeter\/"/);
  for(const file of ['exeter/index.html','exeter/this-weekend/index.html','exeter/free-things-to-do/index.html','exeter/rainy-day/index.html'])assert.match(read(file),/href="\/parent-notes\/exeter-birthday-parties\/">Exeter birthday parties &amp; hall hire<\/a>/);
 });
+test('December farm, play-space and craft café additions keep unpublished details qualified',()=>{
+ const card=id=>html.match(new RegExp(`<article class="bp-provider" data-provider-id="${id}"[\\s\\S]*?<\\/article>`))?.[0];
+ const drakes=card('drakes-farm'),custard=card('custard-town'),craft=card('craft-ventures');
+ assert(drakes&&custard&&craft);
+ for(const v of ['From £13.50 per child','£50 private hire fee','April to October','0–7 years','<dd>13</dd>','<dd>25</dd>','mailto:info@drakesfarm.net'])assert(drakes.includes(v),v);
+ for(const v of ['From £125 for the group','£175','£200','54 incl. adults','nut-free','non-refundable','two addresses','No smaller open-play party price'])assert(custard.includes(v),v);
+ for(const v of ['Ask for a quote','not published online','confirm the location','tel:+447470342465'])assert(craft.includes(v),v);
+ assert.doesNotMatch(craft,/£\d/);
+ for(const c of [drakes,custard,craft])assert.doesNotMatch(c,/<img/);
+ const src=JSON.parse(read('qa/birthday-sources-2026-10-20.json')).providers;
+ for(const id of ['drakes-farm','custard-town','craft-ventures'])assert.equal(src.find(p=>p.id===id).source_review.checked,'2026-12-10');
+});
