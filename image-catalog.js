@@ -143,6 +143,17 @@
     imageAlt:'Father Christmas and two elves at The BIG Sheep',
     imageReference:'Organiser photograph used to promote the Father Christmas Experience. Capture date unconfirmed. Resized and converted to WebP.'
   };
+  photos['cotley-reindeer']={
+    image:'assets/images/cotley-reindeer.webp',
+    credit:'Cotley Farm Christmas',
+    photoSource:'https://www.cotleychristmas.co.uk/reindeer/',
+    photoLicence:'',
+    photoLicenceUrl:'',
+    imageKind:'location',
+    imageLabel:'Organiser photo',
+    imageAlt:'A close-up of one of the reindeer at Cotley Farm Christmas',
+    imageReference:'Organiser photograph from the Cotley Farm Christmas reindeer page. Capture date unconfirmed. Resized and converted to WebP.'
+  };
   const edenFatherChristmasGallery=[
     ['welcome','Father Christmas and two elves smiling for the camera'],
     ['elves','Three elves performing on the stage'],
@@ -184,7 +195,7 @@
       if(p.name==='Christmas Train of Lights – Dartmouth Steam Railway')return 'dartmouth-train-of-lights';
       if(p.name==='Train of Lights+Santa – Dartmouth Steam Railway')return 'dartmouth-train-santa';
       if(p.name==='THE POLAR EXPRESS™ Train Ride – South Devon Railway')return 'south-devon-polar-express';
-      if(p.name==='Cotley Farm Christmas')return 'christmas-tree-field';
+      if(p.name==='Cotley Farm Christmas')return 'cotley-reindeer';
       if(/^Exe Valley Christmas Trees/.test(p.name))return 'thorverton';
       if(p.name==='RHS Glow – Rosemoor')return 'rosemoor';
       if(p.name==='Bay of Lights Christmas Illumination Trail – Torquay')return 'torquay-harbour';
