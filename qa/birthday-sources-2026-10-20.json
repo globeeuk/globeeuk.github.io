@@ -688,6 +688,48 @@
       "subject": "Stock photograph of an indoor climbing frame and ball pit, pictured as an example of soft play",
       "publication_ready": true,
       "checked": "2026-11-16"
+    },
+    {
+      "id": "drakes-farm",
+      "source": "https://commons.wikimedia.org/wiki/File:Young_goats_and_lambs_at_petting_farm.jpg",
+      "image": "/assets/parent-notes/farm-animals-reference.webp",
+      "credit": "Cupofjoy",
+      "kind": "Farm animals example",
+      "alt": "Two goats and a lamb resting on straw in a farm pen",
+      "rights": "CC0",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Cropped, resized and converted to WebP.",
+      "subject": "Farm animals example; not a photograph of the venue",
+      "publication_ready": true,
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "custard-town",
+      "source": "https://www.pexels.com/photo/wooden-toys-on-the-corner-of-the-bedroom-6692939/",
+      "image": "/assets/parent-notes/playroom-toys-reference.webp",
+      "credit": "Tara Winstead",
+      "kind": "Indoor play example",
+      "alt": "Wooden toys and a small balance bike in a bright playroom",
+      "rights": "Pexels License",
+      "licence": "https://www.pexels.com/license/",
+      "changes": "Cropped, resized and converted to WebP.",
+      "subject": "Indoor play example; not a photograph of the venue",
+      "publication_ready": true,
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "craft-ventures",
+      "source": "https://commons.wikimedia.org/wiki/File:Kids_Zone_Bastelstation_Kunstmuseum_Karlsruhe.jpg",
+      "image": "/assets/parent-notes/craft-table-reference.webp",
+      "credit": "Kunstmuseum Karlsruhe",
+      "kind": "Craft table example",
+      "alt": "Round craft tables with stools and materials in a children’s craft room",
+      "rights": "CC BY 4.0",
+      "licence": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "Cropped, resized and converted to WebP.",
+      "subject": "Craft table example; not a photograph of the venue",
+      "publication_ready": true,
+      "checked": "2026-12-10"
     }
   ],
   "unpublishedImageCount": 6

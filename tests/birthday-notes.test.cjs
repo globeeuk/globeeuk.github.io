@@ -64,7 +64,7 @@ test('December farm, play-space and craft café additions keep unpublished detai
  for(const v of ['From £125 for the group','£175','£200','54 incl. adults','nut-free','non-refundable','two addresses','No smaller open-play party price'])assert(custard.includes(v),v);
  for(const v of ['Ask for a quote','not published online','confirm the location','tel:+447470342465'])assert(craft.includes(v),v);
  assert.doesNotMatch(craft,/£\d/);
- for(const c of [drakes,custard,craft])assert.doesNotMatch(c,/<img/);
+ for(const c of [drakes,custard,craft])assert.match(c,/class="bp-package-photo"/);
  const src=JSON.parse(read('qa/birthday-sources-2026-10-20.json')).providers;
  for(const id of ['drakes-farm','custard-town','craft-ventures'])assert.equal(src.find(p=>p.id===id).source_review.checked,'2026-12-10');
 });
