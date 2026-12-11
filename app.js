@@ -219,7 +219,7 @@ function renderWeekend(){
   }
   const tabs=`<div class="plans-window-tabs" role="tablist" aria-label="When to go">${[['weekend','This weekend'],['four-weeks','Next 4 weeks']].map(([id,label])=>`<button type="button" role="tab" id="plans-window-${id}" data-plans-window="${id}" aria-selected="${plansWindow===id}" aria-controls="plans-window-panel" tabindex="${plansWindow===id?0:-1}">${label}</button>`).join('')}</div>`;
   const allLink=`${pageLink('plans.html')}&from=${range.start}&to=${range.end}`;
-  sections.push(`<div class="plans-window">${tabs}<div id="plans-window-panel" role="tabpanel" aria-labelledby="plans-window-${plansWindow}" tabindex="0">${weekend.length?rail('weekend-picks',`${plansWindow==='four-weeks'?'Next 4 weeks':'This weekend'} · ${weekend.length} ${weekend.length===1?'idea':'ideas'}`,dateRangeLabel(range),weekend,allLink,'View all'): `<p class="plans-window-empty">No confirmed plans for ${escapeHTML(dateRangeLabel(range))} yet. Try the other date tab.</p>`}</div></div>`);
+  sections.push(`<div class="plans-window">${tabs}<div id="plans-window-panel" role="tabpanel" aria-labelledby="plans-window-${plansWindow}" tabindex="0">${weekend.length?rail('weekend-picks',`${plansWindow==='four-weeks'?'Next 4 weeks':'This weekend'} · ${weekend.length} ${weekend.length===1?'idea':'ideas'}`,dateRangeLabel(range),weekend,allLink,'View all'): `<div class="plans-window-empty"><img class="plans-window-empty-bee" src="/assets/brand/globee-crying-bee.svg" alt="" width="132" height="122"><p>No confirmed plans for ${escapeHTML(dateRangeLabel(range))} yet.</p>${plansWindow==='weekend'?'<button type="button" class="plans-window-empty-action" data-plans-jump="four-weeks">Try the Next 4 weeks <span aria-hidden="true">→</span></button>':''}</div>`}</div></div>`);
   container.setAttribute('aria-label',seasonal||bookAhead?'Seasonal and weekend plans':'This weekend');
   container.innerHTML=sections.join('');
   container.hidden=!sections.length;
@@ -520,6 +520,8 @@ document.addEventListener('click',event=>{
     target?.focus({preventScroll:true});target?.scrollIntoView({block:'start',behavior:'instant'});
     return;
   }
+  const windowJump=event.target.closest('[data-plans-jump]');
+  if(windowJump){plansWindow=windowJump.dataset.plansJump;renderWeekend();document.getElementById(`plans-window-${plansWindow}`)?.focus({preventScroll:true});return;}
   const windowTab=event.target.closest('[data-plans-window]');
   if(windowTab){plansWindow=windowTab.dataset.plansWindow;renderWeekend();document.getElementById(`plans-window-${plansWindow}`)?.focus({preventScroll:true});return;}
   if(event.target.closest('[data-close-map-selection]')){selectedId=null;mapSelectionDismissed=true;$('#map-selection').hidden=true;document.querySelectorAll('.map-pin.selected').forEach(el=>el.classList.remove('selected'));return;}
