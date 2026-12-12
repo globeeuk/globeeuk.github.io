@@ -341,7 +341,7 @@ function render(options={}){
   if($('#plans-page-title')){
     document.body.classList.toggle('christmas-edition-active',activeEdit?.id==='christmas');
     $('#plans-page-title').textContent=activeEdit?activeEdit.title:'What’s on & holiday clubs';
-    $('.plans-intro-copy').textContent=activeEdit?.id==='christmas-book-ahead'?'Family Christmas events with published 2026 dates and booking links. Check availability with the organiser.':activeEdit?.id==='half-term'?'Holiday clubs, days out and shows with confirmed dates for the October school break. Check places, times and prices with each organiser.':activeEdit?.id==='christmas'&&state.region==='Exeter'?'Find Christmas markets, tree farms, Santa visits, festive days out and family shows.':activeEdit?.id==='christmas'?'Christmas events and shows with published dates. Check availability with each organiser.':activeEdit?'Every verified seasonal plan, together in one list.':'Browse upcoming events and holiday clubs in one place.';
+    $('.plans-intro-copy').textContent=activeEdit?.id==='christmas-book-ahead'?'Family Christmas events with published 2026 dates and booking links. Check availability with the organiser.':activeEdit?.id==='half-term'?'Holiday clubs, days out and shows with confirmed dates for the October school break. Check places, times and prices with each organiser.':activeEdit?.id==='christmas'&&state.region==='Exeter'?'Find Christmas markets, tree farms, Santa visits, festive days out and family shows.':activeEdit?.id==='christmas'?'Christmas events and shows with published dates. Check availability with each organiser.':activeEdit?.id==='winter-break'?'Shows, ice rinks, holiday camps and New Year family plans with confirmed dates between 25 December and 2 January. Check times and booking with each organiser.':activeEdit?'Every verified seasonal plan, together in one list.':'Browse upcoming events and holiday clubs in one place.';
     document.title=activeEdit?`${activeEdit.title} in ${state.region==='Exeter'?'Exeter & Devon':state.region} | Globee`:'What’s on & holiday clubs | Globee';
   }
   if($('.weekend-shortcut'))$('.weekend-shortcut').hidden=!!activeEdit;
@@ -354,18 +354,30 @@ function render(options={}){
     const halfTermActive=!!GlobeeDiscovery.seasonalDefinition('half-term',TODAY);
     const christmasDefinition=GlobeeDiscovery.seasonalDefinition('christmas',TODAY);
     const christmasActive=!!christmasDefinition&&(!christmasDefinition.homeEnd||TODAY<=christmasDefinition.homeEnd);
+    const winterBreakActive=!christmasActive&&!!GlobeeDiscovery.seasonalDefinition('winter-break',TODAY);
     halfTermEntry.hidden=!halfTermActive;
     halfTermEntry.href=`plans.html?region=${encodeURIComponent(state.region==='Exeter'?'Devon':state.region)}&edit=half-term`;
     if(christmasEntry){
-      christmasEntry.hidden=!christmasActive;
-      christmasEntry.classList.toggle('devon-christmas-strip',state.region==='Exeter');
-      christmasEntry.href=`plans.html?region=${encodeURIComponent(state.region==='Exeter'?'Devon':state.region)}&edit=christmas`;
-      christmasEntry.querySelector('.christmas-edition').textContent=state.region==='Exeter'?'Exeter & Devon':'THE LOCAL EDIT · CHRISTMAS 2026';
-      christmasEntry.querySelector('.christmas-kinds').textContent=state.region==='Exeter'?'Markets, makers & festive days out.':'Festive days out · Shows';
+      const regionParam=encodeURIComponent(state.region==='Exeter'?'Devon':state.region);
+      const nightArt=christmasEntry.querySelector('.christmas-night-art');
+      christmasEntry.hidden=!christmasActive&&!winterBreakActive;
+      christmasEntry.classList.toggle('devon-christmas-strip',state.region==='Exeter'||winterBreakActive);
+      christmasEntry.classList.toggle('winter-break-strip',winterBreakActive);
+      if(winterBreakActive){
+        christmasEntry.href=`plans.html?region=${regionParam}&edit=winter-break`;
+        christmasEntry.querySelector('.christmas-edition').textContent=`${state.region==='Exeter'?'Exeter & Devon':state.region} · 25 Dec – 2 Jan`;
+        christmasEntry.querySelector('h2').textContent='Winter Break & New Year';
+        christmasEntry.querySelector('.christmas-kinds').textContent='Shows, ice rinks, holiday camps & New Year family fun.';
+        if(nightArt&&!nightArt.src.endsWith('/assets/winter-break-night.svg'))nightArt.src='/assets/winter-break-night.svg';
+      }else{
+        christmasEntry.href=`plans.html?region=${regionParam}&edit=christmas`;
+        christmasEntry.querySelector('.christmas-edition').textContent=state.region==='Exeter'?'Exeter & Devon':'THE LOCAL EDIT · CHRISTMAS 2026';
+        christmasEntry.querySelector('.christmas-kinds').textContent=state.region==='Exeter'?'Markets, makers & festive days out.':'Festive days out · Shows';
+      }
     }
-    if(scoopPromo)scoopPromo.hidden=halfTermActive||christmasActive;
+    if(scoopPromo)scoopPromo.hidden=halfTermActive||christmasActive||winterBreakActive;
     if(winterMapLink)winterMapLink.hidden=!halfTermActive||state.region==='Nottingham';
-    halfTermEntry.closest('.entry-cards').classList.toggle('entry-cards-winter',halfTermActive||christmasActive);
+    halfTermEntry.closest('.entry-cards').classList.toggle('entry-cards-winter',halfTermActive||christmasActive||winterBreakActive);
     if(marketMap){
       marketMap.hidden=!christmasActive||state.region!=='Exeter'||state.view!=='list'||!!hasFilters();
       if(!marketMap.hidden)window.GlobeeChristmasMarketMap?.mount(marketMap);
@@ -388,7 +400,7 @@ function render(options={}){
     $('#results-heading').textContent=state.view==='map'?'Nearby plans on the map':`Plans near ${nearbyOrigin.label}`;
     $('#results-subtitle').textContent=nearbyMiles?`Within ${nearbyMiles} miles · Approximate straight-line distance`:'Closest first · Approximate straight-line distance';
   }
-  const showAllResults=!!nearbyOrigin||isPlansPage&&['half-term','christmas'].includes(state.edit);
+  const showAllResults=!!nearbyOrigin||isPlansPage&&['half-term','christmas','winter-break'].includes(state.edit);
   const combinedChristmas=activeEdit?.id==='christmas'&&state.region==='Exeter'&&!state.age.length&&state.price==='all'&&state.type==='all'&&!state.query&&!state.dates&&!state.collection;
   $('#result-count').textContent=weekendOnlyPilot?'':combinedChristmas?`${CHRISTMAS_TREE_SOURCES.length} tree places · ${places.length} festive plans`:`${places.length} ${places.length===1?'result':'results'}`;
   const searchFeedback=$('#notebook-search-feedback');
