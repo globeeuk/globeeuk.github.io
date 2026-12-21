@@ -69,7 +69,10 @@ if(isPlansPage||isNotebookHome){
   const from=routeParams.get('from'),to=routeParams.get('to');
   const validDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'')&&!Number.isNaN(utcDate(s).getTime())&&isoDate(utcDate(s))===s;
   if(validDate(from)&&validDate(to)&&from<=to)state.dates={start:from,end:to};
-  const edit=dedicatedEdit||(isPlansPage?routeParams.get('edit'):null);
+  let edit=dedicatedEdit||(isPlansPage?routeParams.get('edit'):null);
+  // Shared Christmas links open the school-break edit once it takes over.
+  if(edit==='christmas'&&GlobeeDiscovery.seasonalDefinition('winter-break',TODAY))edit='winter-break';
+  state.breakPart=routeParams.get('part')==='clubs'?'clubs':'days';
   if(GlobeeDiscovery.seasonalDefinition(edit,TODAY))state.edit=edit;
 }
 function updatePlanRoute(){
@@ -83,6 +86,7 @@ function updatePlanRoute(){
   if(state.type!=='all')params.set('type',state.type);
   if(state.dates){params.set('from',state.dates.start);params.set('to',state.dates.end);}
   if(state.edit&&!dedicatedEdit)params.set('edit',state.edit);
+  if(state.edit==='winter-break'&&state.breakPart==='clubs')params.set('part','clubs');
   window.history.replaceState(null,'',`${window.location.pathname}?${params}${window.location.hash}`);
   $('#back-explore').href=pageLink('index.html');
   $('.brand').href=pageLink('index.html');
@@ -226,6 +230,35 @@ function renderWeekend(){
   fixImages(container);setupRails();
 }
 function rail(id,title,subtitle,places,allLink='',allLabel='View all'){if(!places.length)return '';return `<section class="discovery-row" aria-labelledby="${id}-heading"><div class="rail-heading"><div><h2 id="${id}-heading">${escapeHTML(title)}</h2><p>${escapeHTML(subtitle)}</p></div><div class="rail-tools"><span>${places.length} ${places.length===1?'pick':'picks'}</span>${allLink?`<a class="view-all-link" href="${escapeHTML(allLink)}" aria-label="${escapeHTML(allLabel)} ${escapeHTML(title)}">${escapeHTML(allLabel)}${icon('arrow')}</a>`:''}<button class="rail-nav previous" data-rail="${id}" data-direction="-1" aria-label="Previous ${escapeHTML(title)} places">${icon('arrow')}</button><button class="rail-nav" data-rail="${id}" data-direction="1" aria-label="Next ${escapeHTML(title)} places">${icon('arrow')}</button></div></div><div id="${id}" class="place-rail" aria-label="${escapeHTML(title)}">${places.map(card).join('')}</div></section>`;}
+// Checked shows outside Devon; each row drops off after its last performance.
+function nearbyShowsSection(){
+  const guide=$('#christmas-nearby-shows')?.content.firstElementChild.cloneNode(true);
+  if(!guide)return '';
+  for(const show of guide.querySelectorAll('[data-show-end]'))if(show.dataset.showEnd<TODAY)show.remove();
+  for(const area of guide.querySelectorAll('[data-show-area]'))if(!area.querySelector('[data-show-end]'))area.remove();
+  return guide.querySelector('[data-show-end]')?guide.outerHTML:'';
+}
+// HAF places are only for eligible families, so they never sit among open-booking plans.
+const isHafPlan=p=>/\bHAF\b/.test(`${p.name} ${p.priceLabel}`);
+const hasOpenBooking=p=>!isHafPlan(p)||!/^(?:£0 for eligible|free\b)/i.test(p.priceLabel)||/\bpaid\b/i.test(p.priceLabel);
+function winterBreakParts(places){
+  const edit=GlobeeDiscovery.seasonalDefinition('winter-break',TODAY);
+  const lastDay=p=>(p.datePeriods||[]).filter(d=>d.start<=edit.end).map(d=>d.end).sort().at(-1)||'';
+  const clubs=places.filter(p=>p.kind==='club'||isHafPlan(p)),clubIds=new Set(clubs.map(p=>p.id));
+  const outings=places.filter(p=>!clubIds.has(p.id));
+  const beforeChristmas=outings.filter(p=>p.type!=='theatre'&&lastDay(p)<='2026-12-24'),beforeIds=new Set(beforeChristmas.map(p=>p.id));
+  const rest=outings.filter(p=>!beforeIds.has(p.id));
+  return {clubs,outings,beforeChristmas,shows:rest.filter(p=>p.type==='theatre'),days:rest.filter(p=>p.type!=='theatre'),open:clubs.filter(hasOpenBooking),haf:clubs.filter(p=>!hasOpenBooking(p))};
+}
+function renderWinterBreak(places,showNearby){
+  const parts=winterBreakParts(places);
+  const group=(id,title,note,items)=>items.length?`<section class="seasonal-results-group" aria-labelledby="${id}"><div class="seasonal-results-heading"><h3 id="${id}">${title}</h3><p>${note} · ${items.length} ${items.length===1?'plan':'plans'}</p></div><div class="plans-grid" aria-label="${title}">${items.map(card).join('')}</div></section>`:'';
+  const active=!parts.outings.length?'clubs':!parts.clubs.length?'days':state.breakPart;
+  const tab=(id,label,count)=>`<button type="button" data-break-part="${id}" aria-pressed="${active===id}"${count?'':' disabled'}>${label}<span>${count}</span></button>`;
+  $('#discovery-rails').innerHTML=`<div class="break-switch" role="group" aria-label="Choose days out or holiday clubs">${tab('days','Days out',parts.outings.length)}${tab('clubs','Holiday clubs',parts.clubs.length)}</div>`+
+    `<div data-break-panel="days"${active==='days'?'':' hidden'}>${group('break-christmas-heading','Last chance before Christmas','Ends by 24 December',parts.beforeChristmas)}${group('break-days-heading','Ice, lights &amp; days out','Open on dates after Christmas too',parts.days)}${group('break-shows-heading','Shows &amp; pantos','Check seats with the theatre',parts.shows)}${showNearby?nearbyShowsSection():''}</div>`+
+    `<div data-break-panel="clubs"${active==='clubs'?'':' hidden'}>${group('break-open-heading','Paid places listed','Clubs with paid booking. Some also offer funded HAF places',parts.open)}${group('break-haf-heading','Free HAF places','For children eligible for the Holiday Activities and Food programme. Check places with the provider',parts.haf)}</div>`;
+}
 function renderRails(places,showChristmasGuides){
   if(nearbyOrigin){
     const located=places.filter(place=>Number.isFinite(nearbyDistance(place)));
@@ -237,6 +270,8 @@ function renderRails(places,showChristmasGuides){
     const clubs=places.filter(p=>p.kind==='club'),outings=places.filter(p=>p.kind!=='club');
     const group=(id,title,description,items)=>items.length?`<section class="half-term-results-group" aria-labelledby="${id}"><div class="half-term-results-heading"><h3 id="${id}">${title}</h3><p>${description} · ${items.length} ${items.length===1?'plan':'plans'}</p></div><div class="plans-grid" aria-label="${title}">${items.map(card).join('')}</div></section>`:'';
     $('#discovery-rails').innerHTML=group('half-term-clubs-heading','Holiday clubs','For school-break days',clubs)+group('half-term-outings-heading','Days out & shows','For time together',outings);
+  }else if(isPlansPage&&state.edit==='winter-break'&&places.length){
+    renderWinterBreak(places,state.region==='Exeter'&&!state.age.length&&state.price==='all'&&state.type==='all'&&!state.query&&!state.dates&&!state.collection);
   }else if(isPlansPage&&state.edit==='christmas'){
     const santaGuide=showChristmasGuides ? $('#christmas-santa-guide')?.content.firstElementChild.cloneNode(true) : null;
     if(santaGuide){
@@ -249,16 +284,7 @@ function renderRails(places,showChristmasGuides){
       window.GlobeeMyPlans?.addEditorialButtons(santaGuide);
     }
     const santaSection=santaGuide?.querySelector('[data-visit-end]') ? santaGuide.outerHTML : '';
-    const nearbyShows=showChristmasGuides ? $('#christmas-nearby-shows')?.content.firstElementChild.cloneNode(true) : null;
-    if(nearbyShows){
-      for(const show of nearbyShows.querySelectorAll('[data-show-end]')){
-        if(show.dataset.showEnd<TODAY)show.remove();
-      }
-      for(const area of nearbyShows.querySelectorAll('[data-show-area]')){
-        if(!area.querySelector('[data-show-end]'))area.remove();
-      }
-    }
-    const nearbySection=nearbyShows?.querySelector('[data-show-end]') ? nearbyShows.outerHTML : '';
+    const nearbySection=showChristmasGuides?nearbyShowsSection():'';
     const treeGuide=showChristmasGuides?`<section class="seasonal-results-group" aria-labelledby="christmas-trees-heading"><div class="seasonal-results-heading"><h3 id="christmas-trees-heading">Christmas trees</h3><p>Compare cut and pot-grown trees in Exeter and Devon, with prices and visiting details.</p><a class="seasonal-guide-link" href="/exeter/christmas-trees/">Compare tree-buying places ${icon('arrow')}</a></div><div class="tree-source-grid" aria-label="Christmas tree buying places">${CHRISTMAS_TREE_SOURCES.map(([name,area,status,id])=>`<a class="tree-source-card" href="/exeter/christmas-trees/#${id}"><span class="tree-source-area">${area}</span><h4>${name}</h4><span class="tree-source-status">${status}</span><span class="tree-source-action">See buying details ${icon('arrow')}</span></a>`).join('')}</div></section>`:'';
     const markets=state.region==='Exeter'?places.filter(p=>p.type==='market'||/christmas markets?|christmas makers fayre|dickensian christmas evening/i.test(p.name)):[];
     const marketSet=new Set(markets.map(p=>p.id));
@@ -340,8 +366,9 @@ function render(options={}){
   const activeEdit=state.edit?GlobeeDiscovery.seasonalDefinition(state.edit,TODAY):null;
   if($('#plans-page-title')){
     document.body.classList.toggle('christmas-edition-active',activeEdit?.id==='christmas');
+    document.body.classList.toggle('winter-break-active',activeEdit?.id==='winter-break');
     $('#plans-page-title').textContent=activeEdit?activeEdit.title:'What’s on & holiday clubs';
-    $('.plans-intro-copy').textContent=activeEdit?.id==='christmas-book-ahead'?'Family Christmas events with published 2026 dates and booking links. Check availability with the organiser.':activeEdit?.id==='half-term'?'Holiday clubs, days out and shows with confirmed dates for the October school break. Check places, times and prices with each organiser.':activeEdit?.id==='christmas'&&state.region==='Exeter'?'Find Christmas markets, tree farms, Santa visits, festive days out and family shows.':activeEdit?.id==='christmas'?'Christmas events and shows with published dates. Check availability with each organiser.':activeEdit?.id==='winter-break'?'Shows, ice rinks, holiday camps and New Year family plans with confirmed dates between 25 December and 2 January. Check times and booking with each organiser.':activeEdit?'Every verified seasonal plan, together in one list.':'Browse upcoming events and holiday clubs in one place.';
+    $('.plans-intro-copy').textContent=activeEdit?.id==='christmas-book-ahead'?'Family Christmas events with published 2026 dates and booking links. Check availability with the organiser.':activeEdit?.id==='half-term'?'Holiday clubs, days out and shows with confirmed dates for the October school break. Check places, times and prices with each organiser.':activeEdit?.id==='christmas'&&state.region==='Exeter'?'Find Christmas markets, tree farms, Santa visits, festive days out and family shows.':activeEdit?.id==='christmas'?'Christmas events and shows with published dates. Check availability with each organiser.':activeEdit?.id==='winter-break'?'Days out, shows and holiday clubs with confirmed dates from 22 December to 3 January. Check times and booking with each organiser.':activeEdit?'Every verified seasonal plan, together in one list.':'Browse upcoming events and holiday clubs in one place.';
     document.title=activeEdit?`${activeEdit.title} in ${state.region==='Exeter'?'Exeter & Devon':state.region} | Globee`:'What’s on & holiday clubs | Globee';
   }
   if($('.weekend-shortcut'))$('.weekend-shortcut').hidden=!!activeEdit;
@@ -365,9 +392,9 @@ function render(options={}){
       christmasEntry.classList.toggle('winter-break-strip',winterBreakActive);
       if(winterBreakActive){
         christmasEntry.href=`plans.html?region=${regionParam}&edit=winter-break`;
-        christmasEntry.querySelector('.christmas-edition').textContent=`${state.region==='Exeter'?'Exeter & Devon':state.region} · 25 Dec – 2 Jan`;
-        christmasEntry.querySelector('h2').textContent='Winter Break & New Year';
-        christmasEntry.querySelector('.christmas-kinds').textContent='Shows, ice rinks, holiday camps & New Year family fun.';
+        christmasEntry.querySelector('.christmas-edition').textContent=`${state.region==='Exeter'?'Exeter & Devon':state.region} · 22 Dec – 3 Jan`;
+        christmasEntry.querySelector('h2').textContent='The Winter Break Edit';
+        christmasEntry.querySelector('.christmas-kinds').textContent='Days out, shows & holiday clubs.';
         if(nightArt&&!nightArt.src.endsWith('/assets/winter-break-night.svg'))nightArt.src='/assets/winter-break-night.svg';
       }else{
         christmasEntry.href=`plans.html?region=${regionParam}&edit=christmas`;
@@ -390,7 +417,7 @@ function render(options={}){
   if(winterMapLink)winterMapLink.querySelector('a').href=`ice-cream.html?from=${state.region==='Bristol'?'Bristol':'Devon'}`;
   const classesEntry=$('#classes-entry-link');
   if(classesEntry){classesEntry.href=state.region==='Bristol'?'/bristol/classes/':state.region==='Nottingham'?'/nottingham/classes/':'/classes.html';classesEntry.querySelector('.entry-kicker').textContent=state.region==='Bristol'?'Bristol':state.region==='Nottingham'?'Nottingham':'Exeter · Devon';}
-  $('#results-heading').textContent=state.view==='map'?(activeEdit?`${activeEdit.title} on the map`:'Explore on the map'):activeEdit?.id==='half-term'?'All half-term plans':activeEdit?.id==='christmas'?'All Christmas plans':activeEdit?`All ${activeEdit.title}`:weekendOnlyPilot?'Bristol is growing 🐝':hasFilters()?'Matching plans':isPlansPage?'All upcoming plans':'Explore all';
+  $('#results-heading').textContent=state.view==='map'?(activeEdit?`${activeEdit.title} on the map`:'Explore on the map'):activeEdit?.id==='half-term'?'All half-term plans':activeEdit?.id==='christmas'?'All Christmas plans':activeEdit?.id==='winter-break'?'All winter break plans':activeEdit?`All ${activeEdit.title}`:weekendOnlyPilot?'Bristol is growing 🐝':hasFilters()?'Matching plans':isPlansPage?'All upcoming plans':'Explore all';
   $('#results-subtitle').textContent=activeEdit?`${activeEdit.id==='christmas'&&state.region!=='Exeter'?'Festive days out and shows':activeEdit.subtitle} · Until ${dateShort(activeEdit.end)}`:weekendOnlyPilot?`We’re starting with ${places.length} checked picks for this weekend.`:isPlansPage?'What’s on & holiday clubs':hasFilters()?'Places and activities that match your filters.':'Places, what’s on & holiday clubs';
   if(isNotebookHome&&state.notebookSection==='holidays'){
     $('#results-heading').textContent=state.view==='map'?'Holiday clubs on the map':'Holiday clubs';
@@ -521,6 +548,14 @@ function openDetail(id){
 $('#detail-close').addEventListener('click',()=>$('#detail-dialog').close());
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));
 document.addEventListener('click',event=>{
+  const breakTab=event.target.closest('[data-break-part]');
+  if(breakTab){
+    state.breakPart=breakTab.dataset.breakPart;
+    document.querySelectorAll('[data-break-part]').forEach(b=>b.setAttribute('aria-pressed',String(b===breakTab)));
+    document.querySelectorAll('[data-break-panel]').forEach(panel=>{panel.hidden=panel.dataset.breakPanel!==state.breakPart;});
+    updatePlanRoute();
+    return;
+  }
   const planning=event.target.closest('[data-planning-shortcut]');
   if(planning?.dataset.planningAction==='weekend'&&isNotebookHome){
     event.preventDefault();

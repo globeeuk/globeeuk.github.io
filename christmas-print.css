@@ -182,3 +182,31 @@
 @media(max-width:600px){
   .christmas-market-list,.christmas-santa-counties{grid-template-columns:1fr}
 }
+
+/* School-break edition: takes over from the Christmas masthead. */
+.plans-page.winter-break-active .plans-intro{
+  position:relative;isolation:isolate;overflow:hidden;display:block;
+  min-height:clamp(180px,19vw,238px);padding:clamp(22px,3.4vw,42px);margin-bottom:18px;
+  border-radius:10px;background:#1f2f4a;color:#fff;
+}
+.plans-page.winter-break-active .plans-intro::before{
+  content:"";position:absolute;inset:0 0 0 auto;width:44%;z-index:-1;
+  background:url("/assets/winter-break-night.svg") right bottom / contain no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%);
+}
+.plans-page.winter-break-active .plans-intro>div{width:54%}
+.plans-page.winter-break-active .plans-intro .eyebrow{color:#f3d37a}
+.plans-page.winter-break-active .plans-intro h1{color:#fff}
+.plans-page.winter-break-active .plans-intro .plans-intro-copy{color:#dfe9f5}
+.break-switch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 26px}
+.break-switch button{
+  min-height:54px;padding:10px 14px;border:1px solid #1f2f4a;border-radius:8px;
+  background:#fff;color:#1f2f4a;font:700 17px/1.2 var(--heading);cursor:pointer;
+}
+.break-switch button span{margin-left:8px;font-weight:500;opacity:.75}
+.break-switch button[aria-pressed="true"]{background:#1f2f4a;color:#fff}
+.break-switch button:disabled{opacity:.45;cursor:default}
+@media(max-width:800px){
+  .plans-page.winter-break-active .plans-intro>div{width:62%}
+  .plans-page.winter-break-active .plans-intro::before{width:36%}
+}
