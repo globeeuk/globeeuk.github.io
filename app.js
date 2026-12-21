@@ -368,7 +368,7 @@ function render(options={}){
     document.body.classList.toggle('christmas-edition-active',activeEdit?.id==='christmas');
     document.body.classList.toggle('winter-break-active',activeEdit?.id==='winter-break');
     $('#plans-page-title').textContent=activeEdit?activeEdit.title:'What’s on & holiday clubs';
-    $('.plans-intro-copy').textContent=activeEdit?.id==='christmas-book-ahead'?'Family Christmas events with published 2026 dates and booking links. Check availability with the organiser.':activeEdit?.id==='half-term'?'Holiday clubs, days out and shows with confirmed dates for the October school break. Check places, times and prices with each organiser.':activeEdit?.id==='christmas'&&state.region==='Exeter'?'Find Christmas markets, tree farms, Santa visits, festive days out and family shows.':activeEdit?.id==='christmas'?'Christmas events and shows with published dates. Check availability with each organiser.':activeEdit?.id==='winter-break'?'Days out, shows and holiday clubs with confirmed dates from 22 December to 3 January. Check times and booking with each organiser.':activeEdit?'Every verified seasonal plan, together in one list.':'Browse upcoming events and holiday clubs in one place.';
+    $('.plans-intro-copy').textContent=activeEdit?.id==='christmas-book-ahead'?'Family Christmas events with published 2026 dates and booking links. Check availability with the organiser.':activeEdit?.id==='half-term'?'Holiday clubs, days out and shows with confirmed dates for the October school break. Check places, times and prices with each organiser.':activeEdit?.id==='christmas'&&state.region==='Exeter'?'Find Christmas markets, tree farms, Santa visits, festive days out and family shows.':activeEdit?.id==='christmas'?'Christmas events and shows with published dates. Check availability with each organiser.':activeEdit?.id==='winter-break'?'Days out, shows and holiday clubs with confirmed dates from 21 December to 3 January. Check times and booking with each organiser.':activeEdit?'Every verified seasonal plan, together in one list.':'Browse upcoming events and holiday clubs in one place.';
     document.title=activeEdit?`${activeEdit.title} in ${state.region==='Exeter'?'Exeter & Devon':state.region} | Globee`:'What’s on & holiday clubs | Globee';
   }
   if($('.weekend-shortcut'))$('.weekend-shortcut').hidden=!!activeEdit;
@@ -392,7 +392,7 @@ function render(options={}){
       christmasEntry.classList.toggle('winter-break-strip',winterBreakActive);
       if(winterBreakActive){
         christmasEntry.href=`plans.html?region=${regionParam}&edit=winter-break`;
-        christmasEntry.querySelector('.christmas-edition').textContent=`${state.region==='Exeter'?'Exeter & Devon':state.region} · 22 Dec – 3 Jan`;
+        christmasEntry.querySelector('.christmas-edition').textContent=`${state.region==='Exeter'?'Exeter & Devon':state.region} · 21 Dec – 3 Jan`;
         christmasEntry.querySelector('h2').textContent='The Winter Break Edit';
         christmasEntry.querySelector('.christmas-kinds').textContent='Days out, shows & holiday clubs.';
         if(nightArt&&!nightArt.src.endsWith('/assets/winter-break-night.svg'))nightArt.src='/assets/winter-break-night.svg';
